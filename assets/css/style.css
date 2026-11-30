@@ -1,0 +1,622 @@
+/* ==========================================================================
+   Typography & Local Fonts
+   ========================================================================== */
+
+/* Fira Code (Variable Font: weight 300 - 700) */
+@font-face {
+    font-family: 'Fira Code';
+    src: url('../fonts/FiraCode-VariableFont_wght.ttf') format('truetype-variations'),
+        url('../fonts/FiraCode-VariableFont_wght.ttf') format('truetype');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'FiraCode';
+    src: url('../fonts/FiraCode-VariableFont_wght.ttf') format('truetype-variations'),
+        url('../fonts/FiraCode-VariableFont_wght.ttf') format('truetype');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Jimmy Script */
+@font-face {
+    font-family: 'Jimmy Script';
+    src: url('../fonts/JimmyScript-Rg.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'JimmyScript';
+    src: url('../fonts/JimmyScript-Rg.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ==========================================================================
+   CSS Variables & Design Tokens
+   ========================================================================== */
+:root {
+    --font-code: 'Fira Code', 'FiraCode', monospace;
+    --font-script: 'Jimmy Script', 'JimmyScript', cursive;
+
+    /* Palette sampled from Canva reference */
+    --color-bg: #F8F5F1;
+    --color-navbar-bg: #F1EDE9;
+    --color-text: #2E2016;
+    --color-text-muted: #7A6F66;
+    --color-accent: #C97A85;
+    --color-border: #E8E2D9;
+    --color-dark-bg: #241A14;
+
+    /* Dimensions */
+    --navbar-height: 72px;
+}
+
+/* ==========================================================================
+   Global Reset & Viewport Constraints
+   ========================================================================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--navbar-height);
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-code);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+main {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* ==========================================================================
+   HOME / HERO SECTION (Full Viewport: 100vw x 100vh)
+   ========================================================================== */
+.home-hero {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    min-height: 100vh;
+    max-width: 100vw;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--color-dark-bg);
+    background-image: url('../images/home/home-bg.png');
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    scroll-margin-top: 0;
+}
+
+/* Scrapbook stage locking the original 16:9 canvas composition */
+.scrapbook-stage {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    max-width: 177.78vh;
+    /* 16 / 9 aspect ratio */
+    max-height: 56.25vw;
+    aspect-ratio: 16 / 9;
+    pointer-events: auto;
+}
+
+/* Base style for absolutely positioned scrapbook assets */
+.scrapbook-item {
+    position: absolute;
+    display: block;
+    user-select: none;
+    -webkit-user-drag: none;
+    pointer-events: auto;
+    cursor: pointer;
+    will-change: transform, filter;
+    transition: filter 0.3s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+/* 1. Center Title Wrapper & Handwriting SVG */
+.scrapbook-title-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
+    --parallax-x: calc(var(--mouse-x, 0) * 8px);
+    --parallax-y: calc(var(--mouse-y, 0) * 6px);
+    transform: translate3d(var(--parallax-x), var(--parallax-y), 0);
+    transition: transform 0.2s ease-out;
+    animation: titleBreathe 7s ease-in-out infinite alternate;
+}
+
+@keyframes titleBreathe {
+    0% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) + 0px), 0) scale(1);
+    }
+    100% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) - 4px), 0) scale(1.01);
+    }
+}
+
+.handwriting-svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* 2. Lace Butterflies (Top-Left) */
+.item-butterflies {
+    top: 18.02%;
+    left: 10%;
+    width: 14.17%;
+    height: auto;
+    z-index: 5;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
+    --parallax-x: calc(var(--mouse-x, 0) * -22px);
+    --parallax-y: calc(var(--mouse-y, 0) * -16px);
+    animation: butterflyFlutter 5s ease-in-out infinite;
+    transform-origin: 30% 60%;
+    transition: filter 0.35s ease;
+}
+
+.item-butterflies:hover {
+    filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.5));
+    animation: butterflyExcited 1.2s ease-in-out infinite;
+}
+
+@keyframes butterflyFlutter {
+    0% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) + 0px), 0) rotate(0deg) scale(1);
+    }
+    25% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) - 8px), 0) rotate(-2.5deg) scale(1.02);
+    }
+    50% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) - 2px), 0) rotate(1.5deg) scale(0.98);
+    }
+    75% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) - 10px), 0) rotate(-1deg) scale(1.03);
+    }
+    100% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) + 0px), 0) rotate(0deg) scale(1);
+    }
+}
+
+@keyframes butterflyExcited {
+    0%, 100% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) - 12px), 0) rotate(-3.5deg) scale(1.07);
+    }
+    50% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) - 18px), 0) rotate(3deg) scale(1.09);
+    }
+}
+
+/* 3. Polaroid Selfie with Pink Washi Tape (Bottom-Left) */
+.item-selfie {
+    top: 64%;
+    left: 6%;
+    width: 14.76%;
+    height: auto;
+    z-index: 6;
+    filter: drop-shadow(0 16px 32px rgba(0, 0, 0, 0.45));
+    --parallax-x: calc(var(--mouse-x, 0) * 18px);
+    --parallax-y: calc(var(--mouse-y, 0) * 14px);
+    animation: polaroidFloatLeft 6s ease-in-out infinite;
+    transform-origin: center center;
+    transition: filter 0.35s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+.item-selfie:hover {
+    filter: drop-shadow(0 28px 50px rgba(0, 0, 0, 0.65));
+    animation: none;
+    transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) - 12px), 0) scale(1.07) rotate(-2deg);
+}
+
+@keyframes polaroidFloatLeft {
+    0% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) + 0px), 0) rotate(0deg);
+    }
+    50% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) - 7px), 0) rotate(-1.5deg);
+    }
+    100% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) + 0px), 0) rotate(0deg);
+    }
+}
+
+/* 4. Polaroid Mirror Selfie with Checkered Washi Tape (Top-Right) */
+.item-mirrorselfie {
+    top: 18.64%;
+    left: 79.06%;
+    width: 16.15%;
+    height: auto;
+    z-index: 6;
+    filter: drop-shadow(0 16px 32px rgba(0, 0, 0, 0.45));
+    --parallax-x: calc(var(--mouse-x, 0) * -16px);
+    --parallax-y: calc(var(--mouse-y, 0) * 16px);
+    animation: polaroidFloatRight 6.8s ease-in-out infinite;
+    transform-origin: center center;
+    transition: filter 0.35s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+.item-mirrorselfie:hover {
+    filter: drop-shadow(0 28px 50px rgba(0, 0, 0, 0.65));
+    animation: none;
+    transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) - 12px), 0) scale(1.07) rotate(2deg);
+}
+
+@keyframes polaroidFloatRight {
+    0% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) + 0px), 0) rotate(0deg);
+    }
+    50% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) - 8px), 0) rotate(1.6deg);
+    }
+    100% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) + 0px), 0) rotate(0deg);
+    }
+}
+
+/* 5. White Lace Ribbon Bow (Bottom-Right) */
+.item-ribbon {
+    top: 66.67%;
+    left: 65.80%;
+    width: 17.50%;
+    height: auto;
+    z-index: 5;
+    filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.35));
+    --parallax-x: calc(var(--mouse-x, 0) * 16px);
+    --parallax-y: calc(var(--mouse-y, 0) * -12px);
+    animation: ribbonFloat 5.6s ease-in-out infinite;
+    transform-origin: center center;
+    transition: filter 0.35s ease;
+}
+
+.item-ribbon:hover {
+    filter: drop-shadow(0 20px 32px rgba(0, 0, 0, 0.5));
+    animation: none;
+    transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) - 8px), 0) scale(1.06) rotate(-1.5deg);
+}
+
+@keyframes ribbonFloat {
+    0% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) + 0px), 0) rotate(0deg);
+    }
+    50% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) - 6px), 0) rotate(1.4deg);
+    }
+    100% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) + 0px), 0) rotate(0deg);
+    }
+}
+
+/* 6. Silver Sparkle Stars */
+.item-star {
+    width: 3%;
+    height: auto;
+    z-index: 7;
+    filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.5));
+    --parallax-x: calc(var(--mouse-x, 0) * -26px);
+    --parallax-y: calc(var(--mouse-y, 0) * -22px);
+    animation: starTwinkle 3.5s ease-in-out infinite alternate;
+    transform-origin: center center;
+    transition: filter 0.25s ease;
+}
+
+.item-star:hover {
+    filter: drop-shadow(0 0 22px rgba(255, 255, 255, 0.95)) drop-shadow(0 0 8px #FFD700);
+    animation: starHoverSpin 1s linear infinite;
+}
+
+.star-top-center {
+    top: 17.84%;
+    left: 58.61%;
+    animation-delay: 0s;
+}
+
+.star-mid-left {
+    top: 48.83%;
+    left: 20%;
+    animation-delay: 0.9s;
+}
+
+.star-bottom-center {
+    top: 82.36%;
+    left: 35.73%;
+    animation-delay: 1.8s;
+}
+
+.star-right-ribbon {
+    top: 68.83%;
+    left: 89.20%;
+    animation-delay: 2.7s;
+}
+
+@keyframes starTwinkle {
+    0% {
+        opacity: 0.8;
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) + 0px), 0) scale(0.94) rotate(0deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) + 0px), 0) scale(1.1) rotate(12deg);
+    }
+}
+
+@keyframes starHoverSpin {
+    0% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) + 0px), 0) scale(1.22) rotate(0deg);
+    }
+    100% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) + 0px), 0) scale(1.22) rotate(360deg);
+    }
+}
+
+/* 7. Interactive Tactile Tap / Click Spring Physics */
+.scrapbook-item.is-tapped {
+    animation: tapSpring 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards !important;
+}
+
+@keyframes tapSpring {
+    0% {
+        transform: translate3d(var(--parallax-x, 0px), var(--parallax-y, 0px), 0) scale(0.92);
+    }
+    50% {
+        transform: translate3d(var(--parallax-x, 0px), calc(var(--parallax-y, 0px) - 14px), 0) scale(1.14);
+    }
+    100% {
+        transform: translate3d(var(--parallax-x, 0px), var(--parallax-y, 0px), 0) scale(1);
+    }
+}
+
+/* 8. Whimsical Sparkle Burst & Stardust Particles */
+.home-sparkle-particle {
+    position: absolute;
+    pointer-events: none;
+    z-index: 25;
+    width: 16px;
+    height: 16px;
+    background-image: url('../images/home/bintang-silver.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95)) drop-shadow(0 0 4px #FFD700);
+    animation: sparkleBurst 0.7s ease-out forwards;
+}
+
+@keyframes sparkleBurst {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(0.3) rotate(0deg);
+    }
+    60% {
+        opacity: 0.95;
+        transform: translate(var(--tx), var(--ty)) scale(1.15) rotate(var(--rot));
+    }
+    100% {
+        opacity: 0;
+        transform: translate(var(--tx), calc(var(--ty) + 12px)) scale(0.2) rotate(calc(var(--rot) + 50deg));
+    }
+}
+
+.home-stardust-trail {
+    position: fixed;
+    pointer-events: none;
+    z-index: 999998;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #FFFDF8 25%, rgba(255, 215, 0, 0.65) 65%, transparent 100%);
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.9), 0 0 14px rgba(255, 215, 0, 0.55);
+    animation: stardustFade 0.6s cubic-bezier(0.2, 0.8, 0.3, 1) forwards;
+}
+
+@keyframes stardustFade {
+    0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% + var(--dy, 12px))) scale(0.1);
+    }
+}
+
+/* 7. SCROLL TO EXPLORE (Bottom Center) */
+.scroll-explore {
+    position: absolute;
+    bottom: 4.8%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: var(--font-code);
+    font-size: clamp(15px, 0.78vw, 13px);
+    letter-spacing: 0.2em;
+    color: #9E9187;
+    text-transform: uppercase;
+    text-decoration: none;
+    z-index: 15;
+    white-space: nowrap;
+    transition: color 0.25s ease, opacity 0.25s ease;
+    animation: scrollBounce 2.5s ease-in-out infinite;
+}
+
+.scroll-explore:hover {
+    color: #F1EDE9;
+    opacity: 1;
+}
+
+/* 8. Pink Circular Floating Sound Button (Fixed in bottom-right corner) */
+.sound-button {
+    position: fixed;
+    bottom: clamp(20px, 3vw, 36px);
+    right: clamp(20px, 3vw, 36px);
+    width: clamp(42px, 3.5vw, 54px);
+    height: clamp(42px, 3.5vw, 54px);
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 9999;
+    transition: transform 0.25s cubic-bezier(0.2, 0, 0.2, 1), filter 0.25s ease;
+    filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.4));
+}
+
+.sound-button img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+}
+
+.sound-button:hover {
+    transform: translateY(-3px) scale(1.1);
+    filter: drop-shadow(0 8px 24px rgba(201, 122, 133, 0.55));
+}
+
+.sound-button:active {
+    transform: translateY(0) scale(0.96);
+}
+
+.sound-button.playing {
+    animation: soundPulse 1.8s infinite;
+}
+
+/* Sound Button: Muted State */
+.sound-button.is-muted {
+    opacity: 0.65;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.25));
+}
+
+.sound-button.is-muted img {
+    filter: grayscale(1);
+    opacity: 0.7;
+}
+
+.sound-button.is-muted::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    width: 84%;
+    height: 3px;
+    background: #e85a71;
+    border-radius: 2px;
+    transform: translateY(-50%) rotate(-45deg);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+    pointer-events: none;
+}
+
+.sound-button.is-muted:hover {
+    transform: translateY(-2px) scale(1.05);
+    opacity: 0.85;
+}
+
+/* Sound Button: Enabled State (Returns fully to original vibrant colors) */
+.sound-button.is-enabled {
+    opacity: 1;
+    filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.4));
+}
+
+.sound-button.is-enabled img {
+    filter: none;
+    opacity: 1;
+}
+
+.sound-button.is-enabled:hover {
+    transform: translateY(-3px) scale(1.1);
+    filter: drop-shadow(0 8px 24px rgba(201, 122, 133, 0.55));
+}
+
+@keyframes soundPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.08);
+    }
+}
+
+/* ==========================================================================
+   PORTFOLIO CONTENT SECTIONS
+   ========================================================================== */
+.section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 100px clamp(20px, 6vw, 80px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-bottom: 1px dashed var(--color-border);
+}
+
+.section:nth-child(even) {
+    background-color: #ECE7E1;
+}
+
+.section-title {
+    font-family: var(--font-script);
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    color: var(--color-text);
+    margin-bottom: 16px;
+    font-weight: normal;
+}
+
+.section-subtitle {
+    font-family: var(--font-code);
+    font-size: clamp(0.9rem, 1.2vw, 1.1rem);
+    color: var(--color-text-muted);
+    letter-spacing: 0.05em;
+    max-width: 600px;
+}
+
+/* Utility classes */
+.font-code {
+    font-family: var(--font-code);
+}
+
+.font-script {
+    font-family: var(--font-script);
+}
+
+

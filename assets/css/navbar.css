@@ -1,0 +1,242 @@
+/* ==========================================================================
+   NAVBAR COMPONENT
+   Strictly fills 100% of viewport width (edge-to-edge, no overflow)
+   ========================================================================== */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: var(--navbar-height, 72px);
+
+    background-color: var(--color-navbar-bg, #F1EDE9);
+    border-bottom: 1px solid var(--color-border, #E8E2D9);
+
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+/* NAVBAR INNER GRID
+   Column 1 (1fr): Left navigation links (HOME at margin, ABOUT & EXPERIENCE follow with organized gap)
+   Column 2 (auto): Centered bunny logo (exact 50% horizontal center)
+   Column 3 (1fr): Right navigation links (PROJECT & GALLERY follow, CONTACT at margin with organized gap)
+*/
+.navbar-inner {
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0 clamp(24px, 4vw, 64px);
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* NAVIGATION LINK GROUPS */
+.nav-group {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: var(--nav-item-gap, clamp(16px, 2.5vw, 44px));
+}
+
+.nav-left {
+    justify-content: flex-start;
+}
+
+.nav-right {
+    justify-content: flex-end;
+}
+
+/* NAVIGATION LINKS */
+.nav-link {
+    font-family: var(--font-code, 'Fira Code', monospace);
+    font-size: clamp(16px, 1.25vw, 19px);
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    color: var(--color-text, #2E2016);
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: nowrap;
+    position: relative;
+    padding: 8px 6px;
+    transition: color 0.25s ease, opacity 0.25s ease;
+}
+
+.nav-link:hover {
+    color: var(--color-accent, #D8869E);
+    opacity: 0.9;
+}
+
+.nav-link.active {
+    color: var(--color-accent, #D8869E);
+    font-weight: 600;
+}
+
+/* Active indicator dot underneath active item */
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 4px;
+    background-color: var(--color-accent, #D8869E);
+    border-radius: 50%;
+}
+
+/* CENTER LOGO */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 clamp(16px, 2.5vw, 40px);
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.nav-logo img {
+    height: clamp(74.8px, 3.4vw, 92.3px);
+    width: auto;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.25s ease;
+}
+
+/* HAMBURGER TOGGLE BUTTON (Hidden on desktop) */
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.nav-toggle:hover {
+    background-color: rgba(46, 32, 22, 0.05);
+}
+
+.hamburger-bar {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background-color: var(--color-text, #2E2016);
+    border-radius: 2px;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+/* Hamburger animation when open */
+.nav-toggle.is-open .hamburger-bar:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle.is-open .hamburger-bar:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-toggle.is-open .hamburger-bar:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/* MOBILE DROPDOWN MENU */
+.mobile-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background-color: var(--color-navbar-bg, #F1EDE9);
+    border-bottom: 1px solid var(--color-border, #E8E2D9);
+    box-shadow: 0 12px 28px rgba(46, 32, 22, 0.08);
+    padding: 20px 24px;
+    flex-direction: column;
+    gap: 14px;
+    box-sizing: border-box;
+}
+
+.mobile-menu.is-open {
+    display: flex;
+}
+
+.mobile-nav-link {
+    font-family: var(--font-code, 'Fira Code', monospace);
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: var(--color-text, #2E2016);
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 10px 14px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link.active {
+    background-color: rgba(201, 122, 133, 0.12);
+    color: var(--color-accent, #D8869E);
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+
+/* Tablets & Small Laptops: tighten spacing */
+@media (max-width: 992px) {
+    .navbar-inner {
+        padding: 0 20px;
+    }
+
+    .nav-group {
+        gap: clamp(10px, 1.6vw, 22px);
+    }
+
+    .nav-link {
+        font-size: 15px;
+        letter-spacing: 0.06em;
+    }
+}
+
+/* Mobile & Small Tablets: show hamburger & clean center logo */
+@media (max-width: 768px) {
+    .navbar {
+        height: 64px;
+    }
+
+    .navbar-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 20px;
+    }
+
+    .nav-group {
+        display: none;
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    .nav-logo {
+        padding: 0;
+    }
+
+    .nav-logo img {
+        height: 36px;
+    }
+}

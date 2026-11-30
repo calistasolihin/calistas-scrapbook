@@ -1,0 +1,443 @@
+/* ==========================================================================
+   MOBILE PORTRAIT ROTATE NOTICE & LANDSCAPE MOBILE RESPONSIVENESS
+   ========================================================================== */
+
+/* 1. ROTATE PHONE OVERLAY (Hidden by default; shown on mobile portrait only) */
+.rotate-phone-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100dvh;
+    background: rgba(36, 24, 18, 0.84);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    z-index: 999999;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    box-sizing: border-box;
+    touch-action: none;
+}
+
+.rotate-phone-card {
+    width: 100%;
+    max-width: 340px;
+    background-color: #FAF6F0;
+    background-image:
+        radial-gradient(#E8DEC8 0.75px, transparent 0.75px),
+        radial-gradient(#E8DEC8 0.75px, #FAF6F0 0.75px);
+    background-size: 20px 20px;
+    background-position: 0 0, 10px 10px;
+    border-radius: 16px;
+    padding: 32px 24px 28px;
+    text-align: center;
+    box-shadow: 0 24px 60px rgba(20, 10, 5, 0.5);
+    box-sizing: border-box;
+    animation: rotateCardPop 0.35s cubic-bezier(0.18, 0.89, 0.32, 1.28) both;
+}
+
+@keyframes rotateCardPop {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.rotate-phone-icon-wrap {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background: rgba(216, 134, 158, 0.14);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rotate-phone-svg {
+    width: 38px;
+    height: 38px;
+    color: #B4697D;
+    animation: phoneTiltHint 2.2s ease-in-out infinite;
+    transform-origin: center center;
+}
+
+@keyframes phoneTiltHint {
+    0%, 15% {
+        transform: rotate(0deg);
+    }
+    45%, 65% {
+        transform: rotate(-90deg);
+    }
+    90%, 100% {
+        transform: rotate(0deg);
+    }
+}
+
+.rotate-phone-title {
+    font-family: var(--font-script, 'Jimmy Script', cursive);
+    font-size: 2.1rem;
+    font-weight: normal;
+    color: #4A2E18;
+    line-height: 1.15;
+    margin: 0 0 10px;
+}
+
+.rotate-phone-message {
+    font-family: var(--font-code, 'Fira Code', monospace);
+    font-size: 0.84rem;
+    line-height: 1.65;
+    color: #5C4033;
+    margin: 0 0 16px;
+}
+
+.rotate-phone-pill {
+    display: inline-block;
+    font-family: var(--font-code, 'Fira Code', monospace);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #B4697D;
+    background: rgba(212, 126, 147, 0.14);
+    padding: 6px 14px;
+    border-radius: 999px;
+}
+
+/* Show rotate notice ONLY on mobile / narrow portrait screens; disappears automatically in landscape */
+@media (max-width: 900px) and (orientation: portrait) {
+    .rotate-phone-overlay {
+        display: flex;
+    }
+
+    html,
+    body {
+        overflow: hidden !important;
+        height: 100dvh !important;
+    }
+}
+
+/* Also support JS class fallback for touch devices in portrait */
+body.is-mobile-portrait {
+    overflow: hidden !important;
+    height: 100dvh !important;
+}
+
+body.is-mobile-portrait .rotate-phone-overlay {
+    display: flex;
+}
+
+/* ==========================================================================
+   2. HIDE CUSTOM CURSOR ON TOUCH DEVICES
+   ========================================================================== */
+@media (hover: none), (pointer: coarse) {
+    html,
+    body,
+    * {
+        cursor: auto !important;
+    }
+
+    #custom-cursor {
+        display: none !important;
+    }
+}
+
+/* ==========================================================================
+   3. LANDSCAPE MOBILE RESPONSIVE RULES
+   Targets smartphones & small tablets in landscape (height <= 560px)
+   ========================================================================== */
+@media (orientation: landscape) and (max-height: 560px) {
+    :root {
+        --navbar-height: 44px;
+    }
+
+    /* --- NAVBAR: Compact full horizontal bar (no hamburger collapse) --- */
+    .navbar {
+        height: 44px !important;
+    }
+
+    .navbar-inner {
+        display: grid !important;
+        grid-template-columns: 1fr auto 1fr !important;
+        align-items: center !important;
+        padding: 0 max(14px, env(safe-area-inset-left)) 0 max(14px, env(safe-area-inset-right)) !important;
+    }
+
+    .nav-group {
+        display: flex !important;
+        gap: clamp(8px, 1.8vw, 22px) !important;
+    }
+
+    .nav-toggle,
+    .mobile-menu {
+        display: none !important;
+    }
+
+    .nav-link {
+        font-size: clamp(9.5px, 1.45vw, 13px) !important;
+        letter-spacing: 0.06em !important;
+        padding: 4px 2px !important;
+        white-space: nowrap;
+    }
+
+    .nav-logo img {
+        height: 38px !important;
+    }
+
+    /* --- SOUND BUTTON --- */
+    .sound-button {
+        width: 34px !important;
+        height: 34px !important;
+        bottom: 10px !important;
+        right: max(12px, env(safe-area-inset-right)) !important;
+    }
+
+    /* --- HOME SECTION --- */
+    .home-hero {
+        height: 100dvh !important;
+        min-height: 100dvh !important;
+    }
+
+    .scrapbook-stage {
+        max-width: 177.78dvh;
+        max-height: 56.25vw;
+    }
+
+    .scroll-explore {
+        font-size: clamp(9px, 1.35vw, 12px) !important;
+        bottom: 4.5% !important;
+    }
+
+    /* --- ABOUT SECTION --- */
+    .about-section {
+        height: 100dvh !important;
+        min-height: 100dvh !important;
+        scroll-margin-top: 0 !important;
+    }
+
+    .about-stage {
+        max-width: 177.78dvh;
+        max-height: 56.25vw;
+    }
+
+    .about-tap-hint {
+        font-size: clamp(9px, 1.3vw, 12px) !important;
+    }
+
+    .about-modal-backdrop {
+        padding: 12px !important;
+    }
+
+    .about-card-popup {
+        max-width: min(460px, 86vw) !important;
+        max-height: 88dvh !important;
+        padding: 26px 20px 18px !important;
+    }
+
+    .card-story {
+        font-size: clamp(0.74rem, 1.5vw, 0.84rem) !important;
+        line-height: 1.55 !important;
+    }
+
+    .about-camera-carousel {
+        margin-top: 10px !important;
+    }
+
+    .about-carousel-viewport {
+        height: clamp(135px, 44dvh, 210px) !important;
+    }
+
+    .about-carousel-slide {
+        padding: 6px 36px !important;
+    }
+
+    .about-carousel-nav {
+        width: 28px !important;
+        height: 28px !important;
+        font-size: 18px !important;
+    }
+
+    .about-carousel-dots {
+        margin-top: 8px !important;
+        gap: 5px !important;
+    }
+
+    .about-envelope-skills {
+        margin-top: 10px !important;
+    }
+
+    .about-envelope-skills img {
+        max-height: 38dvh !important;
+        width: auto !important;
+        max-width: 72% !important;
+    }
+
+    /* --- SCRAPBOOK SECTION (Fixed-proportion stage scaled smoothly via JS) --- */
+    .scrapbook-section {
+        height: 100dvh !important;
+        min-height: 100dvh !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+    }
+
+    .scrapbook-builder-stage.is-landscape-scaled {
+        width: 1280px !important;
+        height: 720px !important;
+        max-width: none !important;
+        max-height: none !important;
+        flex-shrink: 0 !important;
+        transform-origin: center center !important;
+    }
+
+    .scrapbook-modal-backdrop {
+        padding: 10px !important;
+    }
+
+    .scrapbook-modal-card {
+        max-width: min(480px, 88vw) !important;
+        max-height: 90dvh !important;
+        overflow-y: auto !important;
+        padding: 18px 20px 16px !important;
+    }
+
+    .scrapbook-modal-card .modal-title {
+        font-size: 0.95rem !important;
+        margin-bottom: 6px !important;
+    }
+
+    .scrapbook-modal-card .modal-subtitle {
+        font-size: 0.76rem !important;
+        margin-bottom: 12px !important;
+    }
+
+    /* --- EXPERIENCE SECTION (Full-width scaled 1440x750 composition on mobile landscape) --- */
+    .experience-section {
+        min-height: 100dvh !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+        display: block !important;
+    }
+
+    .experience-stage.is-landscape-scaled {
+        position: absolute !important;
+        top: 44px !important;
+        left: 0 !important;
+        width: 1440px !important;
+        height: 750px !important;
+        max-width: none !important;
+        max-height: none !important;
+        transform-origin: top left !important;
+    }
+
+    .experience-stage.is-landscape-scaled .exp-meta {
+        font-size: 17.5px !important;
+        margin-bottom: 4px !important;
+        line-height: 1.25 !important;
+    }
+
+    .experience-stage.is-landscape-scaled .exp-role {
+        font-size: 25px !important;
+        margin: 0 0 8px 0 !important;
+        line-height: 1.18 !important;
+    }
+
+    .experience-stage.is-landscape-scaled .exp-bullets li {
+        font-size: 15px !important;
+        line-height: 1.48 !important;
+        padding-left: 18px !important;
+        margin-bottom: 4px !important;
+    }
+
+    .experience-stage.is-landscape-scaled .exp-bullets li::before {
+        font-size: 15.5px !important;
+    }
+
+    .exp-modal-card,
+    .exp-popup-card {
+        max-height: 86dvh !important;
+        overflow-y: auto !important;
+    }
+
+    /* --- PROJECT SECTION --- */
+    .project-section {
+        height: 100dvh !important;
+        min-height: 100dvh !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+    }
+
+    .project-stage {
+        max-width: calc(100dvh * (1920 / 1000));
+        max-height: calc(100vw * (1000 / 1920));
+    }
+
+    .project-modal-backdrop {
+        padding: 10px !important;
+    }
+
+    .project-modal-card {
+        flex-direction: row !important;
+        width: 92vw !important;
+        max-width: 92vw !important;
+        min-height: 0 !important;
+        height: 86dvh !important;
+        max-height: 88dvh !important;
+    }
+
+    .project-modal-left {
+        flex: 0 0 46% !important;
+        max-width: 46% !important;
+        min-height: 0 !important;
+        height: 100% !important;
+        padding: 10px !important;
+    }
+
+    .project-carousel {
+        min-height: 0 !important;
+        height: 100% !important;
+    }
+
+    .project-modal-right {
+        flex: 1 1 54% !important;
+        max-width: 54% !important;
+        height: 100% !important;
+        overflow-y: auto !important;
+        padding: 16px 20px 14px !important;
+    }
+
+    .project-modal-title {
+        font-size: clamp(1.3rem, 3vw, 1.8rem) !important;
+    }
+
+    .project-modal-desc,
+    .project-modal-meta {
+        font-size: 0.74rem !important;
+        line-height: 1.5 !important;
+    }
+
+    /* --- GALLERY SECTION --- */
+    .gallery-section {
+        padding: 0 !important;
+    }
+
+    .gallery-stage {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    /* --- CONTACT SECTION --- */
+    .contact-sticky-viewport {
+        height: 100dvh !important;
+    }
+
+    .envelope-group {
+        width: min(56vw, 90dvh) !important;
+        left: calc(50vw - (min(56vw, 90dvh) / 2)) !important;
+        top: 10dvh !important;
+    }
+}

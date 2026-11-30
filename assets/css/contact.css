@@ -1,0 +1,201 @@
+/* ==========================================================================
+   CONTACT SECTION STYLES — ENVELOPE SCROLL REVEAL
+   ========================================================================== */
+
+#contact,
+.contact-section {
+    position: relative;
+    width: 100%;
+    height: 150vh;
+    /* 300vh for scroll animation */
+    min-height: 200vh;
+    background-color: #F1EEE9;
+    border-bottom: none;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.contact-sticky-viewport {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #F1EEE9;
+    background-image: url('../images/contact/contact-bg.png');
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 100% auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ==========================================================================
+   ENVELOPE GROUP & LAYERS
+   ========================================================================== */
+.envelope-group {
+    position: absolute;
+    top: 6vh;
+    left: calc(49.3vw - (38.8vw / 2));
+    width: 38.8vw;
+    will-change: transform;
+    pointer-events: none;
+}
+
+.envelope-group * {
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-user-drag: none;
+}
+
+/* Layer 1: Back Envelope */
+.back-envelope {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: block;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Layers 2-4: Items inside envelope */
+.envelope-item {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: auto;
+    will-change: transform;
+    pointer-events: auto;
+}
+
+.item-card {
+    position: absolute;
+    width: 50%;
+    aspect-ratio: 748 / 580;
+    z-index: 5;
+    pointer-events: auto;
+}
+
+.item-card .card-bg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    pointer-events: none;
+}
+
+/* Outbound links positioned over text lines on the tilted business card */
+.card-link {
+    position: absolute;
+    display: block;
+    cursor: pointer;
+    z-index: 10;
+    text-decoration: none;
+    border-radius: 4px;
+    background-color: transparent;
+    transition: background-color 0.2s ease;
+    -webkit-tap-highlight-color: rgba(255, 255, 255, 0.3);
+    pointer-events: auto;
+    outline: none;
+}
+
+.card-link:hover,
+.card-link:focus-visible {
+    background-color: rgba(255, 255, 255, 0.22);
+    outline: none;
+}
+
+.card-link.link-calistasolihin {
+    left: 30.89%;
+    top: 41.46%;
+    width: 41.71%;
+    height: 7.07%;
+    transform: translate(-50%, -50%) rotate(-14.8deg);
+}
+
+.card-link.link-artbycals {
+    left: 69.02%;
+    top: 28.46%;
+    width: 28.07%;
+    height: 7.07%;
+    transform: translate(-50%, -50%) rotate(-14.8deg);
+}
+
+.card-link.link-email {
+    left: 50.82%;
+    top: 54.02%;
+    width: 66.44%;
+    height: 7.59%;
+    transform: translate(-50%, -50%) rotate(-14.8deg);
+}
+
+.card-link.link-linkedin {
+    left: 54.44%;
+    top: 71.68%;
+    width: 22.33%;
+    height: 6.9%;
+    transform: translate(-50%, -50%) rotate(-14.8deg);
+}
+
+.item-photo {
+    width: 46%;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.item-message {
+    width: 100%;
+    z-index: 4;
+    pointer-events: none;
+}
+
+/* Layer 5: Front Envelope (semi-transparent 85-90% opacity overlay) */
+.front-envelope {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    z-index: 5;
+    opacity: 0.88;
+    pointer-events: none;
+}
+
+/* Layer 6: White Flower (always on top of everything) */
+.item-flower {
+    width: 35%;
+    z-index: 4;
+    pointer-events: none;
+}
+
+/* ==========================================================================
+   RESPONSIVE (Mobile <= 768px / 375px)
+   ========================================================================== */
+@media (max-width: 768px) and (orientation: portrait) {
+    .envelope-group {
+        width: 82vw;
+        left: calc(50vw - (82vw / 2));
+        top: 8vh;
+    }
+}
+
+/* ==========================================================================
+   PREFERS-REDUCED-MOTION
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+
+    #contact,
+    .contact-section {
+        height: auto !important;
+        min-height: 100vh !important;
+    }
+
+    .contact-sticky-viewport {
+        position: relative !important;
+        height: 100vh !important;
+    }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K572X3XV"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calista Solihin — Envelope Scroll Reveal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="scroll-section">
+        <div class="sticky-viewport">
+
+            <!-- Decorative Watermark: Script outline text spanning bottom edge -->
+            <div class="watermark-container" aria-hidden="true">
+                <svg class="watermark-svg" viewBox="0 0 1920 350" preserveAspectRatio="xMidYMax meet">
+                    <text x="50%" y="82%" text-anchor="middle" class="watermark-text">Calista Solihin</text>
+                </svg>
+            </div>
+
+            <!-- Envelope Group: Moves down by 10% of height from Frame A to Frame B -->
+            <div class="envelope-group" id="envelopeGroup">
+                <!-- Layer 1: Back Envelope (z 1) -->
+                <img src="assets/back-envelope.png" class="back-envelope" alt="Envelope Back">
+
+                <!-- Layer 2: Business Card (z 2) -->
+                <div class="envelope-item item-card" data-start="0.10" data-end="0.70">
+                    <img src="assets/bussiness-card.png" class="card-bg" alt="Business Card">
+                    <!-- Outbound Link: @calistasolihin -->
+                    <a href="https://www.instagram.com/calistasolihin?utm_source=ig_web_button_share_sheet&amp;bqrl=ZDNlZDc0MzIxNw=="
+                        target="_blank" rel="noopener noreferrer" class="card-link link-calistasolihin"
+                        aria-label="Instagram @calistasolihin" title="Instagram: @calistasolihin"></a>
+                    <!-- Outbound Link: @artbycals -->
+                    <a href="https://www.instagram.com/artbycals?utm_source=ig_web_button_share_sheet&amp;lqvp=ZDNlZDc0MzIxNw=="
+                        target="_blank" rel="noopener noreferrer" class="card-link link-artbycals"
+                        aria-label="Instagram @artbycals" title="Instagram: @artbycals"></a>
+                    <!-- Outbound Link: Email to calistasolihinn@gmail.com -->
+                    <a href="mailto:calistasolihinn@gmail.com" class="card-link link-email"
+                        aria-label="Send email to calistasolihinn@gmail.com" title="Email: calistasolihinn@gmail.com"></a>
+                    <!-- Outbound Link: LinkedIn -->
+                    <a href="https://www.linkedin.com/in/calista-solihin"
+                        target="_blank" rel="noopener noreferrer" class="card-link link-linkedin"
+                        aria-label="LinkedIn profile" title="LinkedIn: calista-solihin"></a>
+                </div>
+
+                <!-- Layer 3: Profile Photo Polaroid (z 3) -->
+                <img src="assets/profile-photo.png" class="envelope-item item-photo" data-start="0.20" data-end="0.90" alt="Profile Photo">
+
+                <!-- Layer 4: Warm Message Doily (z 4) -->
+                <img src="assets/warm-message.png" class="envelope-item item-message" data-start="0.00" data-end="0.60" alt="Warm Message">
+
+                <!-- Layer 5: Front Envelope (z 5, semi-transparent 85-90% opacity overlay) -->
+                <img src="assets/front-envelope.png?v=2" class="front-envelope" alt="Envelope Front">
+
+                <!-- Layer 6: White Flower (z 6, always on top) -->
+                <img src="assets/white-flower.png" class="envelope-item item-flower" data-start="0.30" data-end="1.00" alt="White Flower">
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

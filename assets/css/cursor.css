@@ -1,0 +1,33 @@
+/* ==========================================================================
+   CUSTOM CURSOR
+   JS-driven so the image renders at an exact specified size (29.3 × 42.2 px)
+   and stays active over every element on the page.
+   ========================================================================== */
+
+/* 1. Hide the native OS cursor over the entire page */
+*,
+*::before,
+*::after {
+    cursor: none !important;
+}
+
+/* 2. The custom cursor element itself */
+#custom-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 17.36px;
+    height: 25px;
+    background-image: url('../images/cursor.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    pointer-events: none;
+    /* never intercepts clicks */
+    z-index: 999999;
+    will-change: transform;
+    transform: translate(-9999px, -9999px);
+    /* off-screen until first mouse move */
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+}

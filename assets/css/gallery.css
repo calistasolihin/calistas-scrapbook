@@ -1,0 +1,390 @@
+/* ==========================================================================
+   GALLERY SECTION STYLES
+   - Full width layout with 1920 x 3000 canvas ratio
+   - Background: gallery-bg.png (1920 x 3000)
+   - Carousels: 1s frame duration, zero transition (instant cut)
+   - Video frames: PNG frames ("watercolor.png", "labuanbajo.png") ready for future video drops
+   ========================================================================== */
+
+.gallery-section {
+    position: relative;
+    width: 100%;
+    min-height: auto;
+    background-color: #F1EEE9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    scroll-margin-top: 0px;
+}
+
+/* Master Stage: 1920 x 3000 proportional canvas (full width) */
+.gallery-stage {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 1920 / 3000;
+    margin: 0 auto;
+    padding: 0;
+    background-image: url('../images/gallery/gallery-bg.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center top;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* Base item positioning */
+.gallery-item {
+    position: absolute;
+    display: block;
+    pointer-events: auto;
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    pointer-events: none;
+    -webkit-user-drag: none;
+}
+
+/* ==========================================================================
+   INDIVIDUAL ELEMENT POSITIONS (655 x 1024 reference grid)
+   ========================================================================== */
+
+/* 1. Title: Art Gallery script */
+.item-gallery-title {
+    left: -1%;
+    top: -2%;
+    width: 45%;
+    z-index: 10;
+}
+
+/* 2. Pink heart button */
+.item-button-hati {
+    left: 3%;
+    top: 11.72%;
+    width: 10%;
+    z-index: 15;
+}
+
+/* 3. Digi camera carousel */
+.item-digi-carousel {
+    left: 12.21%;
+    top: 9.77%;
+    width: 29.92%;
+    z-index: 12;
+}
+
+/* 4. Portrait of girl */
+.item-portrait-girl {
+    left: 44.27%;
+    top: 2%;
+    width: 21.53%;
+    z-index: 5;
+}
+
+/* 5. Labuan Bajo polaroid */
+.item-labuan-bajo {
+    left: 68.70%;
+    top: 7%;
+    width: 26.11%;
+    z-index: 5;
+}
+
+/* 6. Denim flower */
+.item-denim-flower {
+    left: 48%;
+    top: 19%;
+    width: 16%;
+    z-index: 14;
+}
+
+/* 7. Floral pastel horizontal painting */
+.item-floral-pastel-top {
+    left: 60%;
+    top: 23%;
+    width: 32.98%;
+    z-index: 6;
+}
+
+/* 8. Girl in pink gown */
+.item-girl-dress {
+    left: 40%;
+    top: 24.41%;
+    width: 15.42%;
+    z-index: 12;
+}
+
+/* 9. Silver stars */
+.item-silver-stars {
+    left: 32%;
+    top: 33%;
+    width: 10%;
+    z-index: 14;
+}
+
+/* 10. Pearl ribbon */
+.item-pearl-ribbon {
+    left: 76%;
+    top: 32%;
+    width: 40%;
+    z-index: 2;
+}
+
+/* 11. Francesca painting video */
+.item-francesca-video {
+    left: 6.87%;
+    top: 25%;
+    width: 24%;
+    z-index: 10;
+}
+
+/* 12. Pink tulip flower */
+.item-tulip-flower {
+    left: -15%;
+    top: 32%;
+    width: 45%;
+    z-index: 1;
+}
+
+/* 13. Matcha iced drink */
+.item-matcha-cup {
+    left: 40.46%;
+    top: 44%;
+    width: 13.89%;
+    z-index: 12;
+}
+
+/* 14. Japan Trip junk journal */
+.item-japan-junk-book {
+    left: 54.20%;
+    top: 36.13%;
+    width: 26%;
+    z-index: 16;
+}
+
+/* 15. Pocky journal polaroid carousel */
+.item-pocky-carousel {
+    left: 67.94%;
+    top: 42.97%;
+    width: 27.63%;
+    z-index: 11;
+}
+
+/* 16. Charcoal Still Life Drawing */
+.item-charcoal-drawing {
+    left: 6.87%;
+    top: 49.80%;
+    width: 29.16%;
+    z-index: 7;
+}
+
+/* 17. Digital Illustration underwater */
+.item-underwater-digi {
+    left: 41.22%;
+    top: 56.15%;
+    width: 23.82%;
+    z-index: 8;
+}
+
+/* 18. Acrylic Painting palace */
+.item-palace-acrylic {
+    left: 69.47%;
+    top: 65%;
+    width: 21%;
+    z-index: 8;
+}
+
+/* 19. Giraffe doll */
+.item-giraffe-doll {
+    left: 3.05%;
+    top: 65%;
+    width: 12%;
+    z-index: 14;
+}
+
+/* 20. Floral card left */
+.item-floral-card-left {
+    left: 14.50%;
+    top: 65.43%;
+    width: 23.05%;
+    z-index: 7;
+}
+
+/* 21. Pencil Drawing monstera carousel */
+.item-pencil-carousel {
+    left: 5%;
+    top: 77%;
+    width: 20%;
+    z-index: 12;
+}
+
+/* 22. Textured beach painting */
+.item-textured-beach {
+    left: 37.40%;
+    top: 78.12%;
+    width: 22.29%;
+    z-index: 9;
+}
+
+/* 23. Seashell */
+.item-seashell {
+    left: 27.48%;
+    top: 84%;
+    width: 10.84%;
+    z-index: 16;
+}
+
+/* 24. Bandung Study Tour journal carousel */
+.item-bandung-carousel {
+    left: 63.36%;
+    top: 79.59%;
+    width: 29.92%;
+    z-index: 9;
+}
+
+/* 25. Denim star */
+.item-denim-star {
+    right: -7%;
+    top: 75%;
+    width: 26%;
+    z-index: 1;
+}
+
+/* ==========================================================================
+   CAROUSEL ENGINE (Instant Cut, No Transitions)
+   ========================================================================== */
+
+.gallery-carousel {
+    cursor: default;
+}
+
+.gallery-carousel-slide {
+    display: none !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    transition: none !important;
+    animation: none !important;
+    pointer-events: none;
+}
+
+.gallery-carousel-slide.active {
+    display: block !important;
+    position: relative;
+    /* Sizes the parent container naturally */
+}
+
+/* ==========================================================================
+   VIDEO FRAMES & PLAY/PAUSE INTERACTION
+   ========================================================================== */
+
+.gallery-video-card {
+    cursor: pointer;
+    overflow: visible;
+}
+
+.gallery-video-card .gallery-frame-overlay {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: block;
+    pointer-events: none;
+    z-index: 2;
+    /* Sits in front of video */
+    -webkit-user-drag: none;
+}
+
+.gallery-video-card .gallery-frame-video {
+    position: absolute;
+    display: block;
+    object-fit: cover;
+    pointer-events: none;
+    z-index: 1;
+    /* Sits behind frame overlay */
+    border-radius: 2px;
+}
+
+/* Precise cutout positions behind the polaroid frames */
+.item-francesca-video .francesca-video {
+    left: 9%;
+    top: 6%;
+    width: 83%;
+}
+
+.item-labuan-bajo .labuan-video {
+    left: 4.5%;
+    top: 6.5%;
+    width: 91%;
+}
+
+/* Play/Pause indicator overlay */
+.gallery-video-play-badge {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.85);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(35, 22, 14, 0.72);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.22s ease, transform 0.22s ease;
+    pointer-events: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 5;
+}
+
+.gallery-video-play-badge svg {
+    width: 18px;
+    height: 18px;
+    fill: #FFFFFF;
+    margin-left: 2px;
+    /* optical center */
+}
+
+/* When video is paused, show play button */
+.gallery-video-card.is-paused .gallery-video-play-badge {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+/* ==========================================================================
+   RESPONSIVE ADJUSTMENTS
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    .gallery-section {
+        padding: 0 !important;
+    }
+
+    .gallery-stage {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .gallery-video-play-badge {
+        width: 36px;
+        height: 36px;
+    }
+
+    .gallery-video-play-badge svg {
+        width: 14px;
+        height: 14px;
+    }
+}

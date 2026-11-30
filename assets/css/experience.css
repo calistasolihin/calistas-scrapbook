@@ -1,0 +1,460 @@
+/* ==========================================================================
+   EXPERIENCE SECTION (Scrapbook Layout & Automatic Photo Slideshows)
+   Based on master 2880 x 1500 canvas composition
+   ========================================================================== */
+
+.experience-section {
+    position: relative;
+    width: 100vw;
+    height: 92vh;
+    overflow: hidden;
+    scroll-margin-top: 0px;
+    background-color: #F1EDE9;
+    background-image: url('../images/experience/experience-bg.png');
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+/* 2880 x 1500 (1.92:1) Master Proportional Stage */
+.experience-stage {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    max-width: calc(100vh * (2880 / 1500));
+    /* 192vh */
+    max-height: calc(100vw * (1500 / 2880));
+    /* 52.083vw */
+    aspect-ratio: 2880 / 1500;
+    pointer-events: auto;
+    box-sizing: border-box;
+}
+
+/* Base style for absolutely placed decorative items on the stage */
+.exp-item {
+    position: absolute;
+    display: block;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+/* 1. Handwritten Title (Upper-Left) */
+.exp-title {
+    top: 2%;
+    left: 4.2%;
+    width: 35%;
+    height: auto;
+    pointer-events: none;
+    z-index: 5;
+    filter: drop-shadow(0 4px 10px rgba(74, 46, 24, 0.15));
+}
+
+/* 2. Polaroid Photo of Calista with Pink Tape (Upper-Center) */
+.exp-polaroid-wrapper {
+    top: 11.2%;
+    left: 45%;
+    width: 12.8%;
+    height: auto;
+    z-index: 6;
+    transform: rotate(-3.5deg);
+    transition: transform 0.3s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+.exp-polaroid-wrapper:hover {
+    transform: rotate(0deg) scale(1.05);
+}
+
+.exp-polaroid {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 6px 16px rgba(46, 32, 22, 0.22));
+}
+
+/* 3. Cream Wax Seal (Upper-Right of Polaroid) */
+.exp-seal {
+    top: 14.0%;
+    left: 67.2%;
+    width: 8%;
+    height: auto;
+    z-index: 5;
+    filter: drop-shadow(0 4px 10px rgba(74, 46, 24, 0.2));
+    transition: transform 0.3s ease;
+}
+
+.exp-seal:hover {
+    transform: rotate(15deg) scale(1.08);
+}
+
+/* 4. Digital Camera Slideshow Container (Top-Right) */
+.exp-camera-slideshow {
+    display: block;
+    top: 8%;
+    left: 76%;
+    width: 31.0%;
+    aspect-ratio: 948 / 749;
+    z-index: 7;
+    filter: drop-shadow(0 10px 22px rgba(46, 32, 22, 0.26));
+    cursor: default;
+    transition: none;
+}
+
+/* 5. Pink iPod Slideshow Container (Bottom-Left) */
+.exp-ipod-slideshow {
+    display: block;
+    top: 45.8%;
+    left: 1.5%;
+    width: 25.0%;
+    aspect-ratio: 722 / 1034;
+    z-index: 5;
+    filter: drop-shadow(0 10px 22px rgba(46, 32, 22, 0.24));
+    cursor: default;
+    transition: none;
+}
+
+/* Slideshow slides layer (Instant transition, no crossfade or hover transition) */
+.exp-slideshow .exp-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+    visibility: hidden;
+    transition: none;
+    pointer-events: none;
+}
+
+.exp-slideshow .exp-slide.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* 6. Blue Orchid Flower (Bottom-Left on iPod corner) */
+.exp-blue-flower {
+    top: 70%;
+    left: 13%;
+    width: clamp(140px, 21.0%, 340px);
+    height: auto;
+    rotate: 5deg;
+    z-index: 9;
+    cursor: pointer;
+    filter: drop-shadow(0 6px 14px rgba(46, 32, 22, 0.2));
+    transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.exp-blue-flower:hover {
+    transform: rotate(8deg) scale(1.12);
+}
+
+.exp-blue-flower:active {
+    transform: rotate(4deg) scale(0.95);
+}
+
+/* 7. Pink Fabric Star (Bottom-Center on Doily) */
+.exp-pink-star {
+    top: 81%;
+    left: 56%;
+    width: clamp(55px, 7.8%, 125px);
+    height: auto;
+    z-index: 6;
+    cursor: pointer;
+    filter: drop-shadow(0 4px 8px rgba(46, 32, 22, 0.18));
+    transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.exp-pink-star:hover {
+    transform: rotate(-12deg) scale(1.15);
+}
+
+.exp-pink-star:active {
+    transform: rotate(-6deg) scale(0.92);
+}
+
+/* 8. Pink Bunny Button (Bottom-Right) */
+.exp-bunny-btn {
+    top: 53.0%;
+    left: 87.0%;
+    width: clamp(75px, 11.5%, 175px);
+    height: auto;
+    z-index: 10;
+    cursor: pointer;
+    pointer-events: auto;
+    filter: drop-shadow(0 4px 10px rgba(46, 32, 22, 0.18));
+    transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.exp-bunny-btn:hover {
+    transform: rotate(14deg) scale(1.18);
+}
+
+.exp-bunny-btn:active {
+    transform: rotate(6deg) scale(0.92);
+}
+
+/* ==========================================================================
+   EXPERIENCE ENTRIES (Two-Column Editorial Scrapbook Cards)
+   ========================================================================== */
+.exp-entries-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    /* Let clicks/hovers pass through to background buttons */
+    z-index: 5;
+}
+
+.exp-card {
+    position: absolute;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    box-sizing: border-box;
+    pointer-events: auto;
+    /* Cards remain fully interactive */
+}
+
+/* Top-Left Card (Leader & Logo Designer) */
+.exp-card-1 {
+    top: 38%;
+    left: 17.6%;
+    width: 32.0%;
+}
+
+/* Top-Right Card (Content Creator) */
+.exp-card-2 {
+    top: 38%;
+    left: 54.4%;
+    width: 29.0%;
+}
+
+/* Bottom-Left Card (Calligrapher) */
+.exp-card-3 {
+    top: 64%;
+    left: 25.2%;
+    width: 31.0%;
+}
+
+/* Bottom-Right Card (Design Coordinator) */
+.exp-card-4 {
+    top: 64%;
+    left: 61.2%;
+    width: 30.0%;
+}
+
+/* Silver star icon beside each entry (Locked to exact same size: 46px width x 43px height across all 4 entries) */
+.exp-star-icon {
+    width: 46px !important;
+    height: 43px !important;
+    min-width: 46px !important;
+    min-height: 43px !important;
+    max-width: 46px !important;
+    max-height: 43px !important;
+    flex: 0 0 46px !important;
+    flex-shrink: 0 !important;
+    flex-grow: 0 !important;
+    object-fit: contain;
+    display: block;
+    margin-top: 4px;
+    filter: drop-shadow(0 2px 5px rgba(46, 32, 22, 0.22));
+    user-select: none;
+    -webkit-user-drag: none;
+    transition: none;
+}
+
+.exp-card:hover .exp-star-icon {
+    transform: none;
+}
+
+.exp-card-body {
+    flex: 1;
+}
+
+/* 1. Place & time (period): Fira Code Regular, ALL CAPS, 18pt */
+.exp-meta {
+    font-family: var(--font-code, 'Fira Code', monospace);
+    font-size: clamp(12px, 1.2vw, 18pt);
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    color: #7D6855;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 5px;
+    line-height: 1.25;
+}
+
+/* 2. Role: Fira Code SemiBold, ALL CAPS, 30pt */
+.exp-role {
+    font-family: var(--font-code, 'Fira Code', monospace);
+    font-size: clamp(16px, 1.7vw, 30pt);
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    color: #4A3525;
+    text-transform: uppercase;
+    margin: 0 0 10px 0;
+    line-height: 1.2;
+}
+
+.exp-role-link {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s ease, opacity 0.2s ease, text-decoration 0.2s ease;
+}
+
+.exp-role-link:hover,
+.exp-role-link:focus-visible,
+.exp-role-link:active {
+    color: #8C5E3C;
+    opacity: 0.9;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+/* 3. Jobdesk: Fira Code Regular, Sentence case, 16pt */
+.exp-bullets {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.exp-bullets li {
+    font-family: var(--font-code, 'Fira Code', monospace);
+    font-size: clamp(11.5px, 1.0vw, 16pt);
+    font-weight: 400;
+    color: #3D2B1E;
+    line-height: 1.6;
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 4px;
+    text-transform: none;
+    /* Sentence case */
+}
+
+.exp-bullets li::before {
+    content: '•';
+    position: absolute;
+    left: 2px;
+    top: 0;
+    color: #5B412C;
+    font-size: 15px;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN (Tablets & Mobile Screens)
+   ========================================================================== */
+@media (max-width: 900px) and (orientation: portrait) {
+    .experience-section {
+        min-height: auto;
+        height: auto;
+        overflow: visible;
+        padding: 90px 20px 60px 20px;
+        display: block;
+    }
+
+    .experience-stage {
+        max-width: 100%;
+        max-height: none;
+        aspect-ratio: auto;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 28px;
+    }
+
+    /* Mobile Header Stack */
+    .exp-title {
+        position: static;
+        width: min(85%, 340px);
+        margin: 0 auto;
+    }
+
+    .exp-polaroid-wrapper {
+        position: static;
+        width: min(50%, 200px);
+        transform: rotate(-2deg);
+        margin: -10px auto 10px auto;
+    }
+
+    .exp-seal {
+        display: none;
+    }
+
+    /* Mobile Devices Row (Camera and iPod Side by Side) */
+    .exp-camera-slideshow {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: min(88%, 340px);
+        margin: 0 auto;
+    }
+
+    .exp-ipod-slideshow {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: min(75%, 280px);
+        margin: 10px auto 0 auto;
+    }
+
+    .exp-blue-flower,
+    .exp-pink-star {
+        display: none;
+    }
+
+    .exp-bunny-btn {
+        display: block;
+        position: relative;
+        top: auto;
+        left: auto;
+        width: min(24vw, 96px);
+        height: auto;
+        margin: 20px auto 0 auto;
+        cursor: pointer;
+        z-index: 10;
+        filter: drop-shadow(0 4px 10px rgba(46, 32, 22, 0.18));
+    }
+
+    /* Mobile Experience Entries (Stacked Cards) */
+    .exp-entries-container {
+        position: static;
+        width: 100%;
+        max-width: 520px;
+        margin: 15px auto 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .exp-card {
+        position: static;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.45);
+        backdrop-filter: blur(6px);
+        padding: 18px 20px;
+        border-radius: 12px;
+        border: 1px solid rgba(232, 226, 217, 0.7);
+        box-shadow: 0 4px 12px rgba(46, 32, 22, 0.05);
+    }
+
+    .exp-meta {
+        font-size: 13px;
+    }
+
+    .exp-role {
+        font-size: 19px;
+    }
+
+    .exp-bullets li {
+        font-size: 13px;
+    }
+}

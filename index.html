@@ -1,0 +1,2134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K572X3XV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Calista's Scrapbook</title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/style.css?v=20261130a">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/about.css?v=20261130g">
+    <link rel="stylesheet" href="assets/css/experience.css?v=20261130a">
+    <link rel="stylesheet" href="assets/css/project.css?v=20261130a">
+    <link rel="stylesheet" href="assets/css/scrapbook.css?v=20261130a">
+    <link rel="stylesheet" href="assets/css/gallery.css?v=20261130b">
+    <link rel="stylesheet" href="assets/css/contact.css?v=20261130g">
+    <link rel="stylesheet" href="assets/css/cursor.css">
+    <link rel="stylesheet" href="assets/css/mobile-landscape.css?v=20261130d">
+
+    <!-- Ensure website landing page is always Home on initial load -->
+    <script>
+        if ('scrollRestoration' in history) {
+            history.scrollRestoration = 'manual';
+        }
+        window.scrollTo(0, 0);
+    </script>
+</head>
+
+<body>
+
+    <!-- MOBILE PORTRAIT ROTATE NOTICE (Stays visible until user rotates phone to landscape) -->
+    <div class="rotate-phone-overlay" id="rotatePhoneOverlay" role="alertdialog" aria-modal="true"
+        aria-labelledby="rotatePhoneTitle" aria-describedby="rotatePhoneMessage" aria-hidden="true">
+        <div class="rotate-phone-card">
+            <div class="rotate-phone-icon-wrap" aria-hidden="true">
+                <svg class="rotate-phone-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="6" y="2" width="12" height="20" rx="2.5"></rect>
+                    <line x1="11" y1="18" x2="13" y2="18"></line>
+                </svg>
+            </div>
+            <h2 class="rotate-phone-title" id="rotatePhoneTitle">Rotate Your Phone</h2>
+            <p class="rotate-phone-message" id="rotatePhoneMessage">
+                Please turn your phone sideways into landscape mode to explore Calista's Scrapbook properly.
+            </p>
+            <span class="rotate-phone-pill">Landscape Mode Required</span>
+        </div>
+    </div>
+
+    <!-- NAVBAR HEADER (Fixed, full viewport width) -->
+    <header class="navbar">
+        <nav class="navbar-inner" aria-label="Main Navigation">
+
+            <!-- LEFT NAVIGATION -->
+            <div class="nav-group nav-left">
+                <a href="#home" class="nav-link active">HOME</a>
+                <a href="#about" class="nav-link">ABOUT</a>
+                <a href="#experience" class="nav-link">EXPERIENCE</a>
+            </div>
+
+            <!-- CENTER LOGO -->
+            <a href="#scrapbook" class="nav-logo" aria-label="Create Your Own Scrapbook">
+                <img src="assets/images/logo.png" alt="Calista's Scrapbook Rabbit Logo">
+            </a>
+
+            <!-- RIGHT NAVIGATION -->
+            <div class="nav-group nav-right">
+                <a href="#project" class="nav-link">PROJECT</a>
+                <a href="#gallery" class="nav-link">GALLERY</a>
+                <a href="#contact" class="nav-link">CONTACT</a>
+            </div>
+
+            <!-- HAMBURGER BUTTON (Mobile / Tablet) -->
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+
+        </nav>
+
+        <!-- MOBILE DROPDOWN MENU -->
+        <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+            <a href="#home" class="mobile-nav-link active">HOME</a>
+            <a href="#about" class="mobile-nav-link">ABOUT</a>
+            <a href="#experience" class="mobile-nav-link">EXPERIENCE</a>
+            <a href="#project" class="mobile-nav-link">PROJECT</a>
+            <a href="#gallery" class="mobile-nav-link">GALLERY</a>
+            <a href="#contact" class="mobile-nav-link">CONTACT</a>
+        </div>
+    </header>
+
+    <!-- MAIN PORTFOLIO SECTIONS -->
+    <main>
+
+        <!-- HOME / HERO SECTION (Full Viewport 100vw x 100vh with Scrapbook Composition) -->
+        <section id="home" class="home-hero" aria-label="Calista's Scrapbook Home">
+            <div class="scrapbook-stage">
+
+                <!-- 1. Center Title -->
+                <div class="scrapbook-title-wrapper">
+                    <svg class="handwriting-svg" viewBox="0 0 2880 1620" preserveAspectRatio="xMidYMid meet" role="img"
+                        aria-label="Calista's scrapbook title">
+                        <image href="assets/images/home/home-title.png" x="110" y="-60" width="2682" height="1589" />
+                    </svg>
+                </div>
+
+                <!-- 2. Lace Butterflies (Top-Left) -->
+                <img src="assets/images/home/kupu.png" class="scrapbook-item item-butterflies" alt="Lace Butterflies"
+                    loading="eager">
+
+                <!-- 3. Polaroid Selfie with Pink Washi Tape (Bottom-Left) -->
+                <img src="assets/images/home/selfie.png" class="scrapbook-item item-selfie"
+                    alt="Calista Selfie Polaroid" loading="eager">
+
+                <!-- 4. Polaroid Mirror Selfie with Checkered Washi Tape (Top-Right) -->
+                <img src="assets/images/home/mirrorselfie.png" class="scrapbook-item item-mirrorselfie"
+                    alt="Calista Mirror Selfie Polaroid" loading="eager">
+
+                <!-- 5. White Lace Ribbon Bow (Bottom-Right) -->
+                <img src="assets/images/home/pita-putih.png" class="scrapbook-item item-ribbon"
+                    alt="White Lace Ribbon Bow" loading="eager">
+
+                <!-- 6. Silver Sparkle Stars -->
+                <img src="assets/images/home/bintang-silver.png" class="scrapbook-item item-star star-top-center"
+                    alt="Silver Star" loading="eager">
+                <img src="assets/images/home/bintang-silver.png" class="scrapbook-item item-star star-mid-left"
+                    alt="Silver Star" loading="eager">
+                <img src="assets/images/home/bintang-silver.png" class="scrapbook-item item-star star-bottom-center"
+                    alt="Silver Star" loading="eager">
+                <img src="assets/images/home/bintang-silver.png" class="scrapbook-item item-star star-right-ribbon"
+                    alt="Silver Star" loading="eager">
+
+                <!-- 7. SCROLL TO EXPLORE (Bottom Center) -->
+                <a href="#about" class="scroll-explore" aria-label="Scroll to explore portfolio">
+                    <span>SCROLL TO EXPLORE</span>
+                </a>
+
+            </div>
+        </section>
+
+        <section id="about" class="about-section" aria-label="About Calista">
+            <div class="about-stage">
+
+                <!-- 1. "About Me" Script Title (Center Top, Non-Clickable) -->
+                <img src="assets/images/about me/about-title.png" class="about-item about-title" alt="About Me"
+                    loading="eager">
+
+                <!-- 2. Silver Sparkle Stars (Non-Clickable Decorative Stars) -->
+                <img src="assets/images/home/bintang-silver.png" class="about-item about-star star-about-tl"
+                    alt="Silver Star" loading="eager">
+                <img src="assets/images/home/bintang-silver.png" class="about-item about-star star-about-tr"
+                    alt="Silver Star" loading="eager">
+                <img src="assets/images/home/bintang-silver.png" class="about-item about-star star-about-bl"
+                    alt="Silver Star" loading="eager">
+                <img src="assets/images/home/bintang-silver.png" class="about-item about-star star-about-br"
+                    alt="Silver Star" loading="eager">
+
+                <!-- 3. INTERACTIVE SCRAPBOOK ELEMENTS & DECORATIVE PIECES -->
+                <!-- A. Floral Postage Stamp (Top-Left - Decorative) -->
+                <img src="assets/images/about me/stamp-pink.png" class="about-item item-stamp-pink"
+                    alt="Floral Postage Stamp" loading="eager">
+
+                <!-- B. Pink Vinyl Record (Bottom-Left) -->
+                <button type="button" class="about-item about-clickable item-vinyl-pink" data-item="vinyl-pink"
+                    aria-label="Pink Vinyl Record">
+                    <img src="assets/images/about me/vinyl-pink.png" alt="Pink Vinyl Record" loading="eager">
+                </button>
+
+                <!-- C. Vintage Cyber-shot Camera (Left) -->
+                <button type="button" class="about-item about-clickable item-camera" data-item="camera"
+                    aria-label="Sony Cyber-shot Camera">
+                    <img src="assets/images/about me/camera.png" alt="Vintage Sony Cyber-shot Camera" loading="eager">
+                </button>
+
+                <!-- D. Movie Poster Card Slideshow (Bottom-Left) -->
+                <button type="button" class="about-item about-clickable item-movie-poster" data-item="movie-poster"
+                    aria-label="How to Lose a Guy in 10 Days Movie Poster Slideshow">
+                    <img src="assets/images/about me/movie poster/movie-poster1.png" class="about-slide active"
+                        alt="Movie Poster 1" loading="eager">
+                    <img src="assets/images/about me/movie poster/movie-poster2.png" class="about-slide"
+                        alt="Movie Poster 2" loading="eager">
+                    <img src="assets/images/about me/movie poster/movie-poster3.png" class="about-slide"
+                        alt="Movie Poster 3" loading="eager">
+                    <img src="assets/images/about me/movie poster/movie-poster4.png" class="about-slide"
+                        alt="Movie Poster 4" loading="eager">
+                    <img src="assets/images/about me/movie poster/movie-poster5.png" class="about-slide"
+                        alt="Movie Poster 5" loading="eager">
+                    <img src="assets/images/about me/movie poster/movie-poster6.png" class="about-slide"
+                        alt="Movie Poster 6" loading="eager">
+                    <img src="assets/images/about me/movie poster/movie-poster7.png" class="about-slide"
+                        alt="Movie Poster 7" loading="eager">
+                    <img src="assets/images/about me/movie poster/movie-poster8.png" class="about-slide"
+                        alt="Movie Poster 8" loading="eager">
+                </button>
+
+                <!-- E. Embroidered Heart 1 (Bottom-Left - Decorative) -->
+                <img src="assets/images/about me/hati1.png" class="about-item item-heart-1" alt="Embroidered Pink Heart"
+                    loading="eager">
+
+                <!-- F. Polaroid Selfie with Tape (Center) -->
+                <button type="button" class="about-item about-clickable item-selfie-about" data-item="selfie"
+                    aria-label="Calista Polaroid Selfie">
+                    <img src="assets/images/about me/selfie-about.png" alt="Calista Polaroid Selfie" loading="eager">
+                </button>
+
+                <!-- G. Polka Dot Ribbon Bow (Bottom-Center - Decorative) -->
+                <img src="assets/images/about me/ribbon-polkadot.png" class="about-item item-ribbon-polkadot"
+                    alt="Brown Polka Dot Ribbon Bow" loading="eager">
+
+                <!-- H. Rom&nd Lip Tint (Center-Right - Decorative) -->
+                <img src="assets/images/about me/liptint.png" class="about-item item-liptint" alt="Rom&nd Lip Tint"
+                    loading="eager">
+
+                <!-- I. Dried Pink Flower (Top-Right of Center - Decorative) -->
+                <img src="assets/images/about me/flower-pink.png" class="about-item item-flower-pink"
+                    alt="Pink Blossom Flower" loading="eager">
+
+                <!-- J. Brown Envelope & Letter Note (Right) -->
+                <button type="button" class="about-item about-clickable item-envelope-about" data-item="envelope"
+                    aria-label="Envelope with Personal Note">
+                    <img src="assets/images/about me/envelope-about.png" alt="Brown Envelope with Note" loading="eager">
+                </button>
+
+                <!-- K. Embroidered Heart 2 (Top-Right - Decorative) -->
+                <img src="assets/images/about me/hati2.png" class="about-item item-heart-2" alt="Embroidered Pink Heart"
+                    loading="eager">
+
+                <!-- L. Cream Wax Seal (Bottom-Right - Decorative) -->
+                <img src="assets/images/about me/stamp-cream.png" class="about-item item-stamp-cream"
+                    alt="Cream Wax Seal Stamp" loading="eager">
+
+                <!-- Tap Elements Hint (Center Bottom below Polaroid Selfie) -->
+                <p class="about-tap-hint">TAP ELEMENTS</p>
+
+            </div>
+
+            <!-- SCRAPBOOK POPUP CARD MODAL -->
+            <div class="about-modal-backdrop" id="aboutModal" aria-hidden="true">
+                <div class="about-card-popup" role="dialog" aria-modal="true" aria-label="About Calista Story">
+                    <!-- Close Button -->
+                    <button type="button" class="card-close-btn" id="closeAboutModal"
+                        aria-label="Close story popup">×</button>
+
+                    <!-- Card Body -->
+                    <div class="card-header" style="display: none;">
+                        <span class="card-category-tag" id="popupTag"></span>
+                        <h3 class="card-title font-script" id="popupTitle"></h3>
+                    </div>
+                    <div class="card-divider" style="display: none;"></div>
+                    <p class="card-story font-code" id="popupStory">
+                        I love taking aesthetic pictures, whether it's a plate of food that catches my eye or just the
+                        everyday details around me. Take a look at some of the photos I've captured below, and see the
+                        world through my lens.
+                    </p>
+
+                    <!-- Camera Photos Carousel (Visible only for Camera popup) -->
+                    <div class="about-camera-carousel" id="aboutCameraCarousel" style="display: none;">
+                        <div class="about-carousel-container">
+                            <button type="button" class="about-carousel-nav prev" id="aboutCarouselPrev"
+                                aria-label="Previous photo">‹</button>
+                            <div class="about-carousel-viewport">
+                                <div class="about-carousel-track" id="aboutCarouselTrack">
+                                    <div class="about-carousel-slide active"><img
+                                            src="assets/images/about me/carousel/photo-1.JPG" alt="Calista's photo 1"
+                                            loading="lazy"></div>
+                                    <div class="about-carousel-slide"><img
+                                            src="assets/images/about me/carousel/photo-2.jpg" alt="Calista's photo 2"
+                                            loading="lazy"></div>
+                                    <div class="about-carousel-slide"><img
+                                            src="assets/images/about me/carousel/photo-3.JPG" alt="Calista's photo 3"
+                                            loading="lazy"></div>
+                                    <div class="about-carousel-slide"><img
+                                            src="assets/images/about me/carousel/photo-4.jpg" alt="Calista's photo 4"
+                                            loading="lazy"></div>
+                                    <div class="about-carousel-slide"><img
+                                            src="assets/images/about me/carousel/photo-5.jpg" alt="Calista's photo 5"
+                                            loading="lazy"></div>
+                                    <div class="about-carousel-slide"><img
+                                            src="assets/images/about me/carousel/photo-6.JPG" alt="Calista's photo 6"
+                                            loading="lazy"></div>
+                                    <div class="about-carousel-slide"><img
+                                            src="assets/images/about me/carousel/photo-7.JPG" alt="Calista's photo 7"
+                                            loading="lazy"></div>
+                                    <div class="about-carousel-slide"><img
+                                            src="assets/images/about me/carousel/photo-8.jpg" alt="Calista's photo 8"
+                                            loading="lazy"></div>
+                                    <div class="about-carousel-slide"><img
+                                            src="assets/images/about me/carousel/photo-9.jpg" alt="Calista's photo 9"
+                                            loading="lazy"></div>
+                                    <div class="about-carousel-slide"><img
+                                            src="assets/images/about me/carousel/photo-10.jpg" alt="Calista's photo 10"
+                                            loading="lazy"></div>
+                                </div>
+                            </div>
+                            <button type="button" class="about-carousel-nav next" id="aboutCarouselNext"
+                                aria-label="Next photo">›</button>
+                        </div>
+                        <div class="about-carousel-dots" id="aboutCarouselDots">
+                            <button type="button" class="about-carousel-dot active" data-index="0"
+                                aria-label="Go to slide 1"></button>
+                            <button type="button" class="about-carousel-dot" data-index="1"
+                                aria-label="Go to slide 2"></button>
+                            <button type="button" class="about-carousel-dot" data-index="2"
+                                aria-label="Go to slide 3"></button>
+                            <button type="button" class="about-carousel-dot" data-index="3"
+                                aria-label="Go to slide 4"></button>
+                            <button type="button" class="about-carousel-dot" data-index="4"
+                                aria-label="Go to slide 5"></button>
+                            <button type="button" class="about-carousel-dot" data-index="5"
+                                aria-label="Go to slide 6"></button>
+                            <button type="button" class="about-carousel-dot" data-index="6"
+                                aria-label="Go to slide 7"></button>
+                            <button type="button" class="about-carousel-dot" data-index="7"
+                                aria-label="Go to slide 8"></button>
+                            <button type="button" class="about-carousel-dot" data-index="8"
+                                aria-label="Go to slide 9"></button>
+                            <button type="button" class="about-carousel-dot" data-index="9"
+                                aria-label="Go to slide 10"></button>
+                        </div>
+                    </div>
+
+                    <!-- Envelope Skills Graphic (Visible only for Envelope popup) -->
+                    <div class="about-envelope-skills" id="aboutEnvelopeSkills" style="display: none;">
+                        <img src="assets/images/about me/skills.png" alt="Calista's Creative Skills & Tools"
+                            loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="scrapbook" class="scrapbook-section" aria-label="Create Your Own Scrapbook">
+            <div class="scrapbook-builder-stage">
+
+                <!-- Section Header Title -->
+                <h2 class="scrapbook-section-title">CREATE YOUR OWN SCRAPBOOK!</h2>
+
+                <!-- ============================================================
+                     LEFT: 3 OVERLAPPING FOLDERS (TAB 1: SOFT PINK, TAB 2: PINK, TAB 3: BROWN)
+                     ============================================================ -->
+                <div class="folders-wrapper">
+                    <!-- Persistent Tab Triggers (Always Clickable on Top of All Folders) -->
+                    <div class="folder-tab-triggers-bar">
+                        <button type="button" class="folder-tab-trigger tab-trigger-1" data-folder="folder1"
+                            aria-label="Open Folder 1"></button>
+                        <button type="button" class="folder-tab-trigger tab-trigger-2" data-folder="folder2"
+                            aria-label="Open Folder 2"></button>
+                        <button type="button" class="folder-tab-trigger tab-trigger-3" data-folder="folder3"
+                            aria-label="Open Folder 3"></button>
+                    </div>
+
+                    <!-- FOLDER 1: SOFT PINK (Alphabet, Clips, Tapes, Paper, Backgrounds) -->
+                    <div class="folder-container is-active" id="folder1">
+                        <img src="assets/images/scrapbook/folder-softpink.png" class="folder-bg" alt="Soft pink folder"
+                            loading="eager">
+                        <button type="button" class="folder-tab-trigger tab-trigger-1" data-folder="folder1"
+                            aria-label="Open Folder 1"></button>
+
+                        <div class="folder-content folder1-content">
+                            <!-- Alphabet Letters Top (Rows 1 to 3: A through U) -->
+                            <div class="asset-palette-grid grid-letters-top">
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/A.png" aria-label="Letter A"><img
+                                        src="assets/images/scrapbook/stickers/A.png" alt="A"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/B.png" aria-label="Letter B"><img
+                                        src="assets/images/scrapbook/stickers/B.png" alt="B"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/C.png" aria-label="Letter C"><img
+                                        src="assets/images/scrapbook/stickers/C.png" alt="C"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/D.png" aria-label="Letter D"><img
+                                        src="assets/images/scrapbook/stickers/D.png" alt="D"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/E.png" aria-label="Letter E"><img
+                                        src="assets/images/scrapbook/stickers/E.png" alt="E"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/F.png" aria-label="Letter F"><img
+                                        src="assets/images/scrapbook/stickers/F.png" alt="F"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/G.png" aria-label="Letter G"><img
+                                        src="assets/images/scrapbook/stickers/G.png" alt="G"></button>
+
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/H.png" aria-label="Letter H"><img
+                                        src="assets/images/scrapbook/stickers/H.png" alt="H"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/I.png" aria-label="Letter I"><img
+                                        src="assets/images/scrapbook/stickers/I.png" alt="I"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/J.png" aria-label="Letter J"><img
+                                        src="assets/images/scrapbook/stickers/J.png" alt="J"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/K.png" aria-label="Letter K"><img
+                                        src="assets/images/scrapbook/stickers/K.png" alt="K"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/L.png" aria-label="Letter L"><img
+                                        src="assets/images/scrapbook/stickers/L.png" alt="L"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/M.png" aria-label="Letter M"><img
+                                        src="assets/images/scrapbook/stickers/M.png" alt="M"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/N.png" aria-label="Letter N"><img
+                                        src="assets/images/scrapbook/stickers/N.png" alt="N"></button>
+
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/O.png" aria-label="Letter O"><img
+                                        src="assets/images/scrapbook/stickers/O.png" alt="O"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/P.png" aria-label="Letter P"><img
+                                        src="assets/images/scrapbook/stickers/P.png" alt="P"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/Q.png" aria-label="Letter Q"><img
+                                        src="assets/images/scrapbook/stickers/Q.png" alt="Q"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/R.png" aria-label="Letter R"><img
+                                        src="assets/images/scrapbook/stickers/R.png" alt="R"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/S.png" aria-label="Letter S"><img
+                                        src="assets/images/scrapbook/stickers/S.png" alt="S"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/T.png" aria-label="Letter T"><img
+                                        src="assets/images/scrapbook/stickers/T.png" alt="T"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/U.png" aria-label="Letter U"><img
+                                        src="assets/images/scrapbook/stickers/U.png" alt="U"></button>
+                            </div>
+
+                            <!-- Middle Section: V-Z + Note Paper + Clips on Left, 5 Tapes on Right -->
+                            <div class="folder1-middle-section">
+                                <div class="folder1-mid-left">
+                                    <!-- Letters V to Z row (perfectly aligned with columns 1-5 above) -->
+                                    <div class="asset-palette-grid grid-letters-bottom">
+                                        <button type="button" class="palette-item palette-spawn-item"
+                                            data-src="assets/images/scrapbook/stickers/V.png" aria-label="Letter V"><img
+                                                src="assets/images/scrapbook/stickers/V.png" alt="V"></button>
+                                        <button type="button" class="palette-item palette-spawn-item"
+                                            data-src="assets/images/scrapbook/stickers/W.png" aria-label="Letter W"><img
+                                                src="assets/images/scrapbook/stickers/W.png" alt="W"></button>
+                                        <button type="button" class="palette-item palette-spawn-item"
+                                            data-src="assets/images/scrapbook/stickers/X.png" aria-label="Letter X"><img
+                                                src="assets/images/scrapbook/stickers/X.png" alt="X"></button>
+                                        <button type="button" class="palette-item palette-spawn-item"
+                                            data-src="assets/images/scrapbook/stickers/Y.png" aria-label="Letter Y"><img
+                                                src="assets/images/scrapbook/stickers/Y.png" alt="Y"></button>
+                                        <button type="button" class="palette-item palette-spawn-item"
+                                            data-src="assets/images/scrapbook/stickers/Z.png" aria-label="Letter Z"><img
+                                                src="assets/images/scrapbook/stickers/Z.png" alt="Z"></button>
+                                    </div>
+
+                                    <!-- Note Paper & Clips row -->
+                                    <div class="note-and-clips-row">
+                                        <div class="note-paper-thumb palette-spawn-item" data-type="note"
+                                            title="Click to add editable note paper">
+                                            <img src="assets/images/scrapbook/stickers/note-paper.png"
+                                                alt="Write something here note">
+                                        </div>
+                                        <div class="clips-column">
+                                            <button type="button" class="palette-item palette-spawn-item"
+                                                data-src="assets/images/scrapbook/stickers/metal-clip.png"
+                                                aria-label="Metal clip">
+                                                <img src="assets/images/scrapbook/stickers/metal-clip.png"
+                                                    alt="Metal clip">
+                                            </button>
+                                            <button type="button" class="palette-item palette-spawn-item"
+                                                data-src="assets/images/scrapbook/stickers/yellow-clip.png"
+                                                aria-label="Yellow clip">
+                                                <img src="assets/images/scrapbook/stickers/yellow-clip.png"
+                                                    alt="Yellow clip">
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 5 Tapes Column on Right (top tape aligns horizontally with row V-Z) -->
+                                <div class="tapes-column">
+                                    <div class="palette-tape-item palette-spawn-item"
+                                        data-src="assets/images/scrapbook/stickers/tape-brown.png"><img
+                                            src="assets/images/scrapbook/stickers/tape-brown.png" alt="Brown tape">
+                                    </div>
+                                    <div class="palette-tape-item palette-spawn-item"
+                                        data-src="assets/images/scrapbook/stickers/tape-yellow.png"><img
+                                            src="assets/images/scrapbook/stickers/tape-yellow.png" alt="Yellow tape">
+                                    </div>
+                                    <div class="palette-tape-item palette-spawn-item"
+                                        data-src="assets/images/scrapbook/stickers/tape-pink.png"><img
+                                            src="assets/images/scrapbook/stickers/tape-pink.png" alt="Pink tape">
+                                    </div>
+                                    <div class="palette-tape-item palette-spawn-item"
+                                        data-src="assets/images/scrapbook/stickers/tape-purple.png"><img
+                                            src="assets/images/scrapbook/stickers/tape-purple.png" alt="Purple tape">
+                                    </div>
+                                    <div class="palette-tape-item palette-spawn-item"
+                                        data-src="assets/images/scrapbook/stickers/tape-blue.png"><img
+                                            src="assets/images/scrapbook/stickers/tape-blue.png" alt="Blue tape">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Choose Background Paper Title & 7 Swatches -->
+                            <div class="bg-picker-title">CHOOSE BACKGROUND PAPER</div>
+                            <div class="bg-swatches-row">
+                                <div class="bg-swatch-item" data-bg="assets/images/scrapbook/stickers/bg-crimson.png"
+                                    title="Pink Linen"><img src="assets/images/scrapbook/stickers/bg-crimson.png"
+                                        alt="Pink paper"></div>
+                                <div class="bg-swatch-item" data-bg="assets/images/scrapbook/stickers/bg-pattern.png"
+                                    title="Brown Polka Dots"><img src="assets/images/scrapbook/stickers/bg-pattern.png"
+                                        alt="Polka dot paper">
+                                </div>
+                                <div class="bg-swatch-item" data-bg="assets/images/scrapbook/stickers/bg-whitedots.png"
+                                    title="White Pink Dots"><img src="assets/images/scrapbook/stickers/bg-whitedots.png"
+                                        alt="White dots paper">
+                                </div>
+                                <div class="bg-swatch-item" data-bg="assets/images/scrapbook/stickers/bg-pink.png"
+                                    title="Pale Pink"><img src="assets/images/scrapbook/stickers/bg-pink.png"
+                                        alt="Pale pink paper"></div>
+                                <div class="bg-swatch-item" data-bg="assets/images/scrapbook/stickers/bg-darkblue.png"
+                                    title="Dark Blue Stars"><img src="assets/images/scrapbook/stickers/bg-darkblue.png"
+                                        alt="Dark blue paper">
+                                </div>
+                                <div class="bg-swatch-item" data-bg="assets/images/scrapbook/stickers/bg-brown.png"
+                                    title="Brown Kraft"><img src="assets/images/scrapbook/stickers/bg-brown.png"
+                                        alt="Brown paper"></div>
+                                <div class="bg-swatch-item swatch-wide"
+                                    data-bg="assets/images/scrapbook/stickers/bg-blue.png" title="Denim Blue"><img
+                                        src="assets/images/scrapbook/stickers/bg-blue.png" alt="Blue paper"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FOLDER 2: MEDIUM PINK (Buttons, Wax Seals, Postage Stamps, Plushies, Patches) -->
+                    <div class="folder-container" id="folder2">
+                        <img src="assets/images/scrapbook/folder-pink.png" class="folder-bg" alt="Pink folder"
+                            loading="eager">
+                        <button type="button" class="folder-tab-trigger tab-trigger-2" data-folder="folder2"
+                            aria-label="Open Folder 2"></button>
+
+                        <div class="folder-content folder2-content">
+                            <!-- Buttons (Row 1) -->
+                            <div class="asset-palette-grid grid-buttons-row">
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/button-polkadotbrown.png"
+                                    aria-label="Button"><img
+                                        src="assets/images/scrapbook/stickers/button-polkadotbrown.png"
+                                        alt="Button"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/button-pink.png" aria-label="Button"><img
+                                        src="assets/images/scrapbook/stickers/button-pink.png" alt="Button"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/button-blue.png" aria-label="Button"><img
+                                        src="assets/images/scrapbook/stickers/button-blue.png" alt="Button"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/button-purple.png"
+                                    aria-label="Button"><img src="assets/images/scrapbook/stickers/button-purple.png"
+                                        alt="Button"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/button-darkbrown.png"
+                                    aria-label="Button"><img src="assets/images/scrapbook/stickers/button-darkbrown.png"
+                                        alt="Button"></button>
+                            </div>
+
+                            <!-- Buttons (Row 2) -->
+                            <div class="asset-palette-grid grid-buttons-row">
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/button-cream.png"
+                                    aria-label="Button"><img src="assets/images/scrapbook/stickers/button-cream.png"
+                                        alt="Button"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/button-white.png"
+                                    aria-label="Button"><img src="assets/images/scrapbook/stickers/button-white.png"
+                                        alt="Button"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/button-yellow.png"
+                                    aria-label="Button"><img src="assets/images/scrapbook/stickers/button-yellow.png"
+                                        alt="Button"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/button-green.png"
+                                    aria-label="Button"><img src="assets/images/scrapbook/stickers/button-green.png"
+                                        alt="Button"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/button-softpink.png"
+                                    aria-label="Button"><img src="assets/images/scrapbook/stickers/button-softpink.png"
+                                        alt="Button"></button>
+                            </div>
+
+                            <!-- Wax Seals (Row 3) -->
+                            <div class="asset-palette-grid grid-seals-row">
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/stamp-pink.png"
+                                    aria-label="Wax Seal"><img src="assets/images/scrapbook/stickers/stamp-pink.png"
+                                        alt="Wax seal"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/stamp-cream.png"
+                                    aria-label="Wax Seal"><img src="assets/images/scrapbook/stickers/stamp-cream.png"
+                                        alt="Wax seal"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/stamp-blue.png"
+                                    aria-label="Wax Seal"><img src="assets/images/scrapbook/stickers/stamp-blue.png"
+                                        alt="Wax seal"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/stamp-gold.png"
+                                    aria-label="Wax Seal"><img src="assets/images/scrapbook/stickers/stamp-gold.png"
+                                        alt="Wax seal"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/stamp-purple.png"
+                                    aria-label="Wax Seal"><img src="assets/images/scrapbook/stickers/stamp-purple.png"
+                                        alt="Wax seal"></button>
+                            </div>
+
+                            <!-- Postage Stamps (Row 4: 4 stamps) -->
+                            <div class="asset-palette-grid grid-stamps-top">
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/postcard-pink.png"
+                                    aria-label="Stamp"><img src="assets/images/scrapbook/stickers/postcard-pink.png"
+                                        alt="Stamp"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/postcard-purple.png"
+                                    aria-label="Stamp"><img src="assets/images/scrapbook/stickers/postcard-purple.png"
+                                        alt="Stamp"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/postcard-green.png"
+                                    aria-label="Stamp"><img src="assets/images/scrapbook/stickers/postcard-green.png"
+                                        alt="Stamp"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/postcard-blue.png"
+                                    aria-label="Stamp"><img src="assets/images/scrapbook/stickers/postcard-blue.png"
+                                        alt="Stamp"></button>
+                            </div>
+
+                            <!-- Postage Stamps (Row 5: 5 stamps) -->
+                            <div class="asset-palette-grid grid-stamps-bottom">
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/postcard-orange.png"
+                                    aria-label="Stamp"><img src="assets/images/scrapbook/stickers/postcard-orange.png"
+                                        alt="Stamp"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/postcard-navy.png"
+                                    aria-label="Stamp"><img src="assets/images/scrapbook/stickers/postcard-navy.png"
+                                        alt="Stamp"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/postcard-white.png"
+                                    aria-label="Stamp"><img src="assets/images/scrapbook/stickers/postcard-white.png"
+                                        alt="Stamp"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/postcard-black.png"
+                                    aria-label="Stamp"><img src="assets/images/scrapbook/stickers/postcard-black.png"
+                                        alt="Stamp"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/postcard-yellow.png"
+                                    aria-label="Stamp"><img src="assets/images/scrapbook/stickers/postcard-yellow.png"
+                                        alt="Stamp"></button>
+                            </div>
+
+                            <!-- Plushies / Dolls (Row 6) -->
+                            <div class="asset-palette-grid grid-plushies-row">
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/duck.png" aria-label="Duck"><img
+                                        src="assets/images/scrapbook/stickers/duck.png" alt="Duck"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/reindeer.png" aria-label="Reindeer"><img
+                                        src="assets/images/scrapbook/stickers/reindeer.png" alt="Reindeer"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/bunny.png" aria-label="Bunny"><img
+                                        src="assets/images/scrapbook/stickers/bunny.png" alt="Bunny"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/giraffe.png" aria-label="Giraffe"><img
+                                        src="assets/images/scrapbook/stickers/giraffe.png" alt="Giraffe"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/elephant.png" aria-label="Elephant"><img
+                                        src="assets/images/scrapbook/stickers/elephant.png" alt="Elephant"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/penguin.png" aria-label="Penguin"><img
+                                        src="assets/images/scrapbook/stickers/penguin.png" alt="Penguin"></button>
+                            </div>
+
+                            <!-- Embroidered Patches (Row 7: 5 patches) -->
+                            <div class="asset-palette-grid grid-patches-row1">
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/patch-flower.png"
+                                    aria-label="Daisy Patch"><img
+                                        src="assets/images/scrapbook/stickers/patch-flower.png" alt="Daisy"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/patch-brown.png"
+                                    aria-label="Star Patch"><img src="assets/images/scrapbook/stickers/patch-brown.png"
+                                        alt="Star"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/patch-cloud.png"
+                                    aria-label="Cloud Patch"><img src="assets/images/scrapbook/stickers/patch-cloud.png"
+                                        alt="Cloud"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/patch-navy.png"
+                                    aria-label="Star Patch"><img src="assets/images/scrapbook/stickers/patch-navy.png"
+                                        alt="Star"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/patch-butterfly.png"
+                                    aria-label="Butterfly Patch"><img
+                                        src="assets/images/scrapbook/stickers/patch-butterfly.png"
+                                        alt="Butterfly"></button>
+                            </div>
+
+                            <!-- Embroidered Patches (Row 8: 5 patches) -->
+                            <div class="asset-palette-grid grid-patches-row2">
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/patch-pink.png"
+                                    aria-label="Pink Patch"><img src="assets/images/scrapbook/stickers/patch-pink.png"
+                                        alt="Star"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/patch-jeans.png"
+                                    aria-label="Denim Flower Patch"><img
+                                        src="assets/images/scrapbook/stickers/patch-jeans.png" alt="Flower"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/patch-silver.png"
+                                    aria-label="Silver Star"><img
+                                        src="assets/images/scrapbook/stickers/patch-silver.png" alt="Star"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/patch-hati.png"
+                                    aria-label="Heart Patch"><img src="assets/images/scrapbook/stickers/patch-hati.png"
+                                        alt="Heart"></button>
+                                <button type="button" class="palette-item palette-spawn-item"
+                                    data-src="assets/images/scrapbook/stickers/patch-yellow.png"
+                                    aria-label="Yellow Star"><img
+                                        src="assets/images/scrapbook/stickers/patch-yellow.png" alt="Star"></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FOLDER 3: BROWN (Flowers, Vinyls, Camera, Cassette, Polaroid, Ribbons, Stickers) -->
+                    <div class="folder-container" id="folder3">
+                        <img src="assets/images/scrapbook/folder-brown.png" class="folder-bg" alt="Brown folder"
+                            loading="eager">
+                        <button type="button" class="folder-tab-trigger tab-trigger-3" data-folder="folder3"
+                            aria-label="Open Folder 3"></button>
+
+                        <div class="folder-content folder3-content">
+                            <!-- Flowers (Row 1) -->
+                            <button type="button" class="palette-item palette-spawn-item item-f3-flower-white"
+                                data-src="assets/images/scrapbook/stickers/flower-white.png"
+                                aria-label="White Flower"><img src="assets/images/scrapbook/stickers/flower-white.png"
+                                    alt="Flower"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-flower-blue"
+                                data-src="assets/images/scrapbook/stickers/flower-blue.png"
+                                aria-label="Blue Orchid"><img src="assets/images/scrapbook/stickers/flower-blue.png"
+                                    alt="Flower"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-flower-pink"
+                                data-src="assets/images/scrapbook/stickers/flower-pink.png"
+                                aria-label="Pink Flower"><img src="assets/images/scrapbook/stickers/flower-pink.png"
+                                    alt="Flower"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-flower-purple"
+                                data-src="assets/images/scrapbook/stickers/flower-purple.png"
+                                aria-label="Purple Orchid"><img src="assets/images/scrapbook/stickers/flower-purple.png"
+                                    alt="Flower"></button>
+
+                            <!-- Vinyl Records (Row 2) -->
+                            <button type="button" class="palette-item palette-spawn-item item-f3-vinyl-blue"
+                                data-src="assets/images/scrapbook/stickers/vinyl-blue.png" aria-label="Blue Vinyl"><img
+                                    src="assets/images/scrapbook/stickers/vinyl-blue.png" alt="Vinyl"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-vinyl-pink"
+                                data-src="assets/images/scrapbook/stickers/vinyl-pink2.png" aria-label="Pink Vinyl"><img
+                                    src="assets/images/scrapbook/stickers/vinyl-pink2.png" alt="Vinyl"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-vinyl-purple"
+                                data-src="assets/images/scrapbook/stickers/vinyl-purple.png"
+                                aria-label="Purple Vinyl"><img src="assets/images/scrapbook/stickers/vinyl-purple.png"
+                                    alt="Vinyl"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-vinyl-black"
+                                data-src="assets/images/scrapbook/stickers/vinyl-black.png"
+                                aria-label="Black Vinyl"><img src="assets/images/scrapbook/stickers/vinyl-black.png"
+                                    alt="Vinyl"></button>
+
+                            <!-- Media: Digicam, Cassette & Polaroid -->
+                            <button type="button" class="palette-item palette-spawn-item item-f3-digicam"
+                                data-src="assets/images/scrapbook/stickers/digicam.png" aria-label="Digital Camera"><img
+                                    src="assets/images/scrapbook/stickers/digicam.png" alt="Camera"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-recordtape"
+                                data-src="assets/images/scrapbook/stickers/recordtape.png"
+                                aria-label="Cassette Tape"><img src="assets/images/scrapbook/stickers/recordtape.png"
+                                    alt="Cassette"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-polaroid"
+                                data-type="polaroid" aria-label="Polaroid Frame with Photo"
+                                title="Click to add photo to polaroid"><img
+                                    src="assets/images/scrapbook/stickers/polaroid.png" alt="Polaroid"></button>
+
+                            <!-- Left Stack: 4 Bows -->
+                            <button type="button" class="palette-item palette-spawn-item item-f3-ribbon-brown"
+                                data-src="assets/images/scrapbook/stickers/ribbon-brown.png" aria-label="Brown Bow"><img
+                                    src="assets/images/scrapbook/stickers/ribbon-brown.png" alt="Bow"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-ribbon-blue"
+                                data-src="assets/images/scrapbook/stickers/ribbon-blue.png"
+                                aria-label="Blue Checkered Bow"><img
+                                    src="assets/images/scrapbook/stickers/ribbon-blue.png" alt="Bow"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-ribbon-pink"
+                                data-src="assets/images/scrapbook/stickers/ribbon-pink.png"
+                                aria-label="Pink Satin Bow"><img src="assets/images/scrapbook/stickers/ribbon-pink.png"
+                                    alt="Bow"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-ribbon-white"
+                                data-src="assets/images/scrapbook/stickers/ribbon-white.png" aria-label="Pearl Bow"><img
+                                    src="assets/images/scrapbook/stickers/ribbon-white.png" alt="Bow"></button>
+
+                            <!-- Center & Right: Silver Stars, Headphones, Tulips, Stickers -->
+                            <button type="button" class="palette-item palette-spawn-item item-f3-silver-star"
+                                data-src="assets/images/scrapbook/stickers/silver-star.png"
+                                aria-label="Silver Stars"><img src="assets/images/scrapbook/stickers/silver-star.png"
+                                    alt="Silver Stars"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-headphones"
+                                data-src="assets/images/scrapbook/stickers/sticker-headphones.png"
+                                aria-label="Headphones"><img
+                                    src="assets/images/scrapbook/stickers/sticker-headphones.png"
+                                    alt="Headphones"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-pinktulips"
+                                data-src="assets/images/scrapbook/stickers/sticker-pinktulips.png"
+                                aria-label="Pink Tulips"><img
+                                    src="assets/images/scrapbook/stickers/sticker-pinktulips.png"
+                                    alt="Pink Tulips"></button>
+
+                            <button type="button" class="palette-item palette-spawn-item item-f3-daisy"
+                                data-src="assets/images/scrapbook/stickers/sticker-daisy.png"
+                                aria-label="Daisy Sticker"><img src="assets/images/scrapbook/stickers/sticker-daisy.png"
+                                    alt="Daisy"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-orangeflower"
+                                data-src="assets/images/scrapbook/stickers/sticker-orangeflower.png"
+                                aria-label="Flower Branch"><img
+                                    src="assets/images/scrapbook/stickers/sticker-orangeflower.png"
+                                    alt="Flower"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-yellowtulips"
+                                data-src="assets/images/scrapbook/stickers/sticker-yellowtulips.png"
+                                aria-label="Yellow Tulips"><img
+                                    src="assets/images/scrapbook/stickers/sticker-yellowtulips.png"
+                                    alt="Tulips"></button>
+                            <button type="button" class="palette-item palette-spawn-item item-f3-crown"
+                                data-src="assets/images/scrapbook/stickers/sticker-crown.png"
+                                aria-label="Crown Sticker"><img src="assets/images/scrapbook/stickers/sticker-crown.png"
+                                    alt="Crown"></button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- ============================================================
+                     RIGHT: WHITE SCRAPBOOK PAPER WORKSPACE
+                     ============================================================ -->
+                <div class="scrapbook-workspace">
+                    <div class="scrapbook-paper" id="scrapbookPaper">
+                        <!-- Canvas holding all freely placed/draggable elements -->
+                        <div class="scrapbook-elements-canvas" id="scrapbookElementsCanvas"></div>
+                    </div>
+                </div>
+
+                <!-- ============================================================
+                     BOTTOM CONTROLS BAR: TRASH, RESET, TAKE A PIC
+                     ============================================================ -->
+
+                <!-- Reset Button (positioned independently) -->
+                <button type="button" class="scrapbook-pill-btn" id="scrapbookReset"
+                    aria-label="Reset scrapbook composition">
+                    <img src="assets/images/scrapbook/reset-button.png" alt="RESET">
+                </button>
+
+                <!-- Take a Pic Button (positioned independently) -->
+                <button type="button" class="scrapbook-pill-btn" id="takePicBtn"
+                    aria-label="Take picture and export scrapbook">
+                    <img src="assets/images/scrapbook/picture-button.png" alt="TAKE A PIC">
+                </button>
+
+            </div>
+
+            <!-- ============================================================
+                 MODAL 1: POLAROID PHOTO CHOOSER (CAMERA OR UPLOAD)
+                 ============================================================ -->
+            <div class="scrapbook-modal-backdrop" id="polaroidModal" aria-hidden="true">
+                <div class="scrapbook-modal-card" role="dialog" aria-modal="true">
+                    <button type="button" class="modal-close-btn" id="closePolaroidModal"
+                        aria-label="Close modal">×</button>
+
+                    <!-- Choice View -->
+                    <div class="polaroid-options-view" id="polaroidOptionsView">
+                        <h3 class="modal-title">ADD A PHOTO TO POLAROID</h3>
+                        <p class="modal-subtitle">Take a live photo with your camera or upload a picture from your
+                            device to frame inside your scrapbook!</p>
+
+                        <div class="polaroid-options-grid">
+                            <button type="button" class="polaroid-choice-btn" id="openCameraChoiceBtn">
+                                <span class="choice-icon">📷</span>
+                                <span class="choice-label">TAKE A PICTURE</span>
+                            </button>
+                            <button type="button" class="polaroid-choice-btn" id="uploadPhotoChoiceBtn">
+                                <span class="choice-icon">📁</span>
+                                <span class="choice-label">UPLOAD A PICTURE</span>
+                            </button>
+                        </div>
+
+                        <div style="text-align: center; margin-top: 10px;">
+                            <button type="button" class="action-btn action-btn-secondary" id="blankPolaroidBtn"
+                                style="font-size: 0.75rem;">
+                                Insert Blank Frame
+                            </button>
+                        </div>
+
+                        <!-- Hidden File Input -->
+                        <input type="file" id="polaroidFileInput" accept="image/*" style="display: none;">
+                    </div>
+
+                    <!-- Live Camera Feed View -->
+                    <div class="camera-preview-container" id="polaroidCameraView">
+                        <h3 class="modal-title">SMILE FOR THE CAMERA!</h3>
+                        <div class="camera-video-wrapper">
+                            <video id="cameraVideo" autoplay playsinline muted></video>
+                        </div>
+                        <div class="camera-actions-row">
+                            <button type="button" class="action-btn action-btn-primary"
+                                id="capturePhotoBtn">CAPTURE</button>
+                            <button type="button" class="action-btn action-btn-secondary"
+                                id="cancelCameraBtn">CANCEL</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================================
+                 MODAL 2: RESET CONFIRMATION
+                 ============================================================ -->
+            <div class="scrapbook-modal-backdrop" id="resetConfirmModal" aria-hidden="true">
+                <div class="scrapbook-modal-card" role="dialog" aria-modal="true"
+                    style="max-width: 440px; text-align: center;">
+                    <h3 class="modal-title">RESET SCRAPBOOK?</h3>
+                    <p class="modal-subtitle">Are you sure you want to clear your current scrapbook composition? All
+                        placed elements will be removed.</p>
+                    <div style="display: flex; justify-content: center; gap: 14px; margin-top: 20px;">
+                        <button type="button" class="action-btn action-btn-secondary" id="cancelResetBtn">KEEP
+                            EDITING</button>
+                        <button type="button" class="action-btn action-btn-primary" id="confirmResetBtn">YES,
+                            RESET</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================================
+                 MODAL 3: TAKE A PIC EXPORT & PREVIEW
+                 ============================================================ -->
+            <div class="scrapbook-modal-backdrop" id="exportModal" aria-hidden="true">
+                <div class="scrapbook-modal-card" role="dialog" aria-modal="true">
+                    <button type="button" class="modal-close-btn" id="closeExportModal"
+                        aria-label="Close modal">×</button>
+                    <h3 class="modal-title">YOUR SCRAPBOOK CREATION!</h3>
+                    <p class="modal-subtitle">Here is your finished scrapbook! You can save it directly to your device
+                        or send it via email.</p>
+
+                    <div class="export-preview-wrapper" id="exportPreviewWrapper">
+                        <canvas id="exportCanvas"></canvas>
+                        <img id="exportPreviewImg" alt="Finished scrapbook preview" style="display: none;">
+                    </div>
+
+                    <div class="export-actions-row">
+                        <button type="button" class="action-btn action-btn-primary" id="saveImageBtn"
+                            style="padding: 12px; font-size: 0.9rem;">
+                            💾 SAVE IMAGE (DOWNLOAD PNG)
+                        </button>
+
+                        <div class="email-send-box">
+                            <input type="email" class="email-input" id="scrapbookEmailInput"
+                                placeholder="Enter your email">
+                            <button type="button" class="action-btn action-btn-secondary"
+                                id="sendEmailBtn">SEND</button>
+                        </div>
+                        <div class="email-status-message" id="emailStatusNotice"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION (100vw x 100vh with 2880 x 1500 Proportional Scrapbook Stage) -->
+        <section id="experience" class="experience-section" aria-label="Calista's Experience">
+            <div class="experience-stage">
+                <!-- 1. Handwritten Title (Upper-Left) -->
+                <img src="assets/images/experience/experience-title.png" class="exp-item exp-title" alt="Experience"
+                    loading="eager">
+
+                <!-- 2. Polaroid Photo of Calista with Pink Tape (Upper-Center) -->
+                <div class="exp-item exp-polaroid-wrapper">
+                    <img src="assets/images/experience/foto-experience.png" class="exp-polaroid"
+                        alt="Calista's Polaroid Photo" loading="eager">
+                </div>
+
+                <!-- 3. Cream Wax Seal (Upper-Right of Polaroid) -->
+                <img src="assets/images/about me/stamp-cream.png" class="exp-item exp-seal"
+                    alt="Embossed Flower Wax Seal" loading="eager">
+
+                <!-- 4. Digital Camera Slideshow (Top-Right) -->
+                <div class="exp-item exp-slideshow exp-camera-slideshow" aria-label="Digital Camera Slideshow">
+                    <img src="assets/images/experience/pic1.png" alt="Digital Camera Photo 1" class="exp-slide active"
+                        loading="eager">
+                    <img src="assets/images/experience/pic2.png" alt="Digital Camera Photo 2" class="exp-slide"
+                        loading="lazy">
+                    <img src="assets/images/experience/pic3.png" alt="Digital Camera Photo 3" class="exp-slide"
+                        loading="lazy">
+                    <img src="assets/images/experience/pic4.png" alt="Digital Camera Photo 4" class="exp-slide"
+                        loading="lazy">
+                    <img src="assets/images/experience/pic5.png" alt="Digital Camera Photo 5" class="exp-slide"
+                        loading="lazy">
+                </div>
+
+                <!-- 5. Pink iPod Slideshow (Bottom-Left) -->
+                <div class="exp-item exp-slideshow exp-ipod-slideshow" aria-label="Pink iPod Slideshow">
+                    <img src="assets/images/experience/ipod1.png" alt="Pink iPod Photo 1" class="exp-slide active"
+                        width="348.7" height="626.2" loading="eager">
+                    <img src="assets/images/experience/ipod2.png" alt="Pink iPod Photo 2" class="exp-slide"
+                        width="348.7" height="626.2" loading="lazy">
+                    <img src="assets/images/experience/ipod3.png" alt="Pink iPod Photo 3" class="exp-slide"
+                        width="348.7" height="626.2" loading="lazy">
+                    <img src="assets/images/experience/ipod4.png" alt="Pink iPod Photo 4" class="exp-slide"
+                        width="348.7" height="626.2" loading="lazy">
+                </div>
+
+                <!-- 6. Blue Orchid Flower (Bottom-Left on iPod corner) -->
+                <img src="assets/images/experience/flower-blue.png" class="exp-item exp-blue-flower"
+                    alt="Blue Orchid Flower" loading="eager">
+
+                <!-- 7. Pink Fabric Stitched Star (Bottom-Center on Doily) -->
+                <img src="assets/images/experience/star-pink.png" class="exp-item exp-pink-star" alt="Pink Fabric Star"
+                    loading="eager">
+
+                <!-- 8. Pink Bunny Button (Bottom-Right) -->
+                <img src="assets/images/experience/button-bunny.png" class="exp-item exp-bunny-btn"
+                    alt="Pink Bunny Button" loading="eager">
+
+                <!-- 9. Experience Entries Grid / Content (Two-Column Editorial Layout) -->
+                <div class="exp-entries-container">
+                    <!-- Entry 1: Top-Left -->
+                    <div class="exp-card exp-card-1">
+                        <img src="assets/images/home/bintang-silver.png" class="exp-star-icon" alt="Silver Star"
+                            width="46" height="43" aria-hidden="true">
+                        <div class="exp-card-body">
+                            <span class="exp-meta">LOST IN TIME (2023-2024)</span>
+                            <h3 class="exp-role"><a
+                                    href="https://www.instagram.com/_losttintime?utm_source=ig_web_button_share_sheet&amp;fqnt=ZDNlZDc0MzIxNw=="
+                                    target="_blank" rel="noopener noreferrer" class="exp-role-link">LEADER &amp; LOGO
+                                    DESIGNER</a></h3>
+                            <ul class="exp-bullets">
+                                <li>Designed the brand&#39;s logo &amp; identity.</li>
+                                <li>Managed finances and budgeting.</li>
+                                <li>Coordinated team tasks and workflow.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Entry 2: Top-Right -->
+                    <div class="exp-card exp-card-2">
+                        <img src="assets/images/home/bintang-silver.png" class="exp-star-icon" alt="Silver Star"
+                            width="46" height="43" aria-hidden="true">
+                        <div class="exp-card-body">
+                            <span class="exp-meta">VCD UPH 2024-2025</span>
+                            <h3 class="exp-role"><a
+                                    href="https://www.instagram.com/calistasolihin?utm_source=ig_web_button_share_sheet&amp;knvt=ZDNlZDc0MzIxNw=="
+                                    target="_blank" rel="noopener noreferrer" class="exp-role-link">CONTENT CREATOR</a>
+                            </h3>
+                            <ul class="exp-bullets">
+                                <li>Created social media video content.</li>
+                                <li>Produced student activity recaps.</li>
+                                <li>Managed event publications.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Entry 3: Bottom-Left -->
+                    <div class="exp-card exp-card-3">
+                        <img src="assets/images/home/bintang-silver.png" class="exp-star-icon" alt="Silver Star"
+                            width="46" height="43" aria-hidden="true">
+                        <div class="exp-card-body">
+                            <span class="exp-meta">FREELANCE (2022-PRESENT)</span>
+                            <h3 class="exp-role"><a
+                                    href="https://www.instagram.com/artbycals?utm_source=ig_web_button_share_sheet&amp;lqvp=ZDNlZDc0MzIxNw=="
+                                    target="_blank" rel="noopener noreferrer" class="exp-role-link">CALLIGRAPHER</a>
+                            </h3>
+                            <ul class="exp-bullets">
+                                <li>Custom wedding invitations and keepsakes.</li>
+                                <li>Design personalized calligraphy.</li>
+                                <li>Handle commissioned lettering projects.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Entry 4: Bottom-Right -->
+                    <div class="exp-card exp-card-4">
+                        <img src="assets/images/home/bintang-silver.png" class="exp-star-icon" alt="Silver Star"
+                            width="46" height="43" aria-hidden="true">
+                        <div class="exp-card-body">
+                            <span class="exp-meta">HMDKV UPH (2025-PRESENT)</span>
+                            <h3 class="exp-role"><a
+                                    href="https://www.instagram.com/hmdkv_uph?utm_source=ig_web_button_share_sheet&amp;gwpx=ZDNlZDc0MzIxNw=="
+                                    target="_blank" rel="noopener noreferrer" class="exp-role-link">DESIGN
+                                    COORDINATOR</a></h3>
+                            <ul class="exp-bullets">
+                                <li>Lead and coordinate the design team.</li>
+                                <li>Developed publication visuals.</li>
+                                <li>Managed event decorations.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECT SECTION: Selected Projects (100vw x 100vh with Proportional 1920x1000 Stage) -->
+        <section id="project" class="project-section" aria-label="Selected Projects">
+            <div class="project-stage">
+                <!-- Center Title: Selected projects -->
+                <div class="project-title-wrapper" aria-hidden="true">
+                    <img src="assets/images/project/projects-title.png" alt="Selected projects"
+                        class="project-title-img">
+                </div>
+
+                <!-- 1. Top Card: Osaka brochure -->
+                <div class="project-card project-card-top" data-title="Osaka" style="--tilt: -4.5deg;" title="Osaka"
+                    tabindex="0" role="button" aria-haspopup="dialog" aria-label="View Osaka Project Details">
+                    <img src="assets/images/project/preview-osaka.png" alt="Osaka Project" class="project-img"
+                        loading="eager">
+                </div>
+
+                <!-- 2. Top-Right Card: Hello Bakmie signboard -->
+                <div class="project-card project-card-tr" data-title="Hello Bakmie" style="--tilt: 6deg;"
+                    title="Hello Bakmie">
+                    <img src="assets/images/project/preview-bakmie.png" alt="Hello Bakmie Project" class="project-img"
+                        loading="eager">
+                </div>
+
+                <!-- 3. Bottom-Right Card: Calista's Recipe Book -->
+                <div class="project-card project-card-br" data-title="Calista's Recipe Book" style="--tilt: -5deg;"
+                    title="Calista's Recipe Book">
+                    <img src="assets/images/project/preview-recipe.png" alt="Calista's Recipe Book" class="project-img"
+                        loading="eager">
+                </div>
+
+                <!-- 4. Bottom Card: Book & packaging with cutouts -->
+                <div class="project-card project-card-bottom" data-title="Childhood &amp; Play" style="--tilt: 5deg;"
+                    title="Childhood &amp; Play">
+                    <img src="assets/images/project/preview-book.png" alt="Childhood &amp; Play Book Project"
+                        class="project-img" loading="eager">
+                </div>
+
+                <!-- 5. Bottom-Left Card: Made For More light blue card -->
+                <div class="project-card project-card-bl" data-title="Made For More" style="--tilt: -6.5deg;"
+                    title="Made For More">
+                    <img src="assets/images/project/preview-m4m.png" alt="Made For More Project" class="project-img"
+                        loading="eager">
+                </div>
+
+                <!-- 6. Top-Left Card: FD card -->
+                <div class="project-card project-card-tl" data-title="FD" style="--tilt: 6deg;" title="FD">
+                    <img src="assets/images/project/preview-fd.png" alt="FD Project" class="project-img"
+                        loading="eager">
+                </div>
+            </div>
+
+            <!-- OSAKA PROJECT DETAIL POPUP MODAL -->
+            <div class="project-modal-backdrop" id="projectOsakaModal" aria-hidden="true">
+                <div class="project-modal-card" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+                    <!-- Close button -->
+                    <button type="button" class="project-modal-close" id="closeProjectModal"
+                        aria-label="Close project details">×</button>
+
+                    <!-- Left: Carousel Column -->
+                    <div class="project-modal-left">
+                        <div class="project-carousel" id="osakaCarousel">
+                            <div class="project-carousel-wrapper">
+                                <div class="project-carousel-viewport">
+                                    <div class="project-carousel-track" id="osakaCarouselTrack">
+                                        <div class="project-carousel-slide active">
+                                            <img src="assets/images/project/OSAKA/osaka-1.png"
+                                                alt="Osaka Project Photo 1" loading="eager">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/OSAKA/osaka-2.png"
+                                                alt="Osaka Project Photo 2" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <video src="assets/images/project/OSAKA/osaka-3.mp4" loop muted
+                                                playsinline></video>
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <video src="assets/images/project/OSAKA/osaka-4.mp4" loop muted
+                                                playsinline></video>
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <video src="assets/images/project/OSAKA/osaka-5.mp4" loop muted
+                                                playsinline></video>
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <video src="assets/images/project/OSAKA/osaka-6.mp4" loop muted
+                                                playsinline></video>
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <video src="assets/images/project/OSAKA/osaka-7.mp4" loop muted
+                                                playsinline></video>
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/OSAKA/osaka-8.png"
+                                                alt="Osaka Project Photo 8" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/OSAKA/osaka-9.png"
+                                                alt="Osaka Project Photo 9" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/OSAKA/osaka-10.png"
+                                                alt="Osaka Project Photo 10" loading="lazy">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Carousel Navigation - Aligned to photo edges -->
+                                <button type="button" class="project-carousel-btn prev-btn" id="osakaCarouselPrev"
+                                    aria-label="Previous slide">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor"
+                                        stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="13.5 18 7.5 12 13.5 6"></polyline>
+                                    </svg>
+                                </button>
+                                <button type="button" class="project-carousel-btn next-btn" id="osakaCarouselNext"
+                                    aria-label="Next slide">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor"
+                                        stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="10.5 18 16.5 12 10.5 6"></polyline>
+                                    </svg>
+                                </button>
+
+                                <!-- Dot indicators inside carousel slide -->
+                                <div class="project-carousel-dots" id="osakaCarouselDots">
+                                    <span class="carousel-dot active" data-index="0" role="button"
+                                        aria-label="Slide 1"></span>
+                                    <span class="carousel-dot" data-index="1" role="button" aria-label="Slide 2"></span>
+                                    <span class="carousel-dot" data-index="2" role="button" aria-label="Slide 3"></span>
+                                    <span class="carousel-dot" data-index="3" role="button" aria-label="Slide 4"></span>
+                                    <span class="carousel-dot" data-index="4" role="button" aria-label="Slide 5"></span>
+                                    <span class="carousel-dot" data-index="5" role="button" aria-label="Slide 6"></span>
+                                    <span class="carousel-dot" data-index="6" role="button" aria-label="Slide 7"></span>
+                                    <span class="carousel-dot" data-index="7" role="button" aria-label="Slide 8"></span>
+                                    <span class="carousel-dot" data-index="8" role="button" aria-label="Slide 9"></span>
+                                    <span class="carousel-dot" data-index="9" role="button"
+                                        aria-label="Slide 10"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Info & Story Column -->
+                    <div class="project-modal-right">
+                        <div class="project-modal-header">
+                            <h2 class="project-modal-title" id="projectModalTitle">UNFOLD JOY<br>ACROSS OSAKA</h2>
+                            <p class="project-modal-category">TRAVEL POSTER &amp; BROCHURE</p>
+                        </div>
+
+                        <div class="project-modal-story">
+                            <p>This project is designed to attract visitors and showcase Osaka as a family-friendly
+                                destination. Accompanied by a complementary brochure, the project aims to inspire
+                                exploration while providing practical guidance to help visitors navigate and discover
+                                the city.</p>
+                            <p>Through playful, narrative illustrations, it portrays Osaka as a vibrant blend of
+                                tradition and modern entertainment, inviting visitors of all generations to explore the
+                                city and create meaningful experiences.</p>
+                        </div>
+
+                        <div class="project-modal-footer">
+                            <a href="https://www.instagram.com/p/DYgRVmejwse/?jplx=cHc4ZG05Nmo0Y3h1" target="_blank"
+                                rel="noopener noreferrer" class="project-modal-btn">
+                                MORE ABOUT THIS ↗
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FD PROJECT DETAIL POPUP MODAL -->
+            <div class="project-modal-backdrop" id="projectFdModal" aria-hidden="true">
+                <div class="project-modal-card" role="dialog" aria-modal="true" aria-labelledby="fdModalTitle">
+                    <!-- Close button -->
+                    <button type="button" class="project-modal-close" id="closeFdModal"
+                        aria-label="Close project details">×</button>
+
+                    <!-- Left: Carousel Column -->
+                    <div class="project-modal-left">
+                        <div class="project-carousel" id="fdCarousel">
+                            <div class="project-carousel-wrapper">
+                                <div class="project-carousel-viewport">
+                                    <div class="project-carousel-track" id="fdCarouselTrack">
+                                        <div class="project-carousel-slide active">
+                                            <img src="assets/images/project/fd/fd-1.png" alt="FD UPH Project Photo 1"
+                                                loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/fd/fd-2.png" alt="FD UPH Project Photo 2"
+                                                loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/fd/fd-3.png" alt="FD UPH Project Photo 3"
+                                                loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/fd/fd-4.png" alt="FD UPH Project Photo 4"
+                                                loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/fd/fd-5.png" alt="FD UPH Project Photo 5"
+                                                loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/fd/fd-6.png" alt="FD UPH Project Photo 6"
+                                                loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/fd/fd-7.png" alt="FD UPH Project Photo 7"
+                                                loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/fd/fd-8.png" alt="FD UPH Project Photo 8"
+                                                loading="eager" decoding="async">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Carousel Navigation - Aligned to photo edges -->
+                                <button type="button" class="project-carousel-btn prev-btn" id="fdCarouselPrev"
+                                    aria-label="Previous slide">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor"
+                                        stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="13.5 18 7.5 12 13.5 6"></polyline>
+                                    </svg>
+                                </button>
+                                <button type="button" class="project-carousel-btn next-btn" id="fdCarouselNext"
+                                    aria-label="Next slide">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor"
+                                        stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="10.5 18 16.5 12 10.5 6"></polyline>
+                                    </svg>
+                                </button>
+
+                                <!-- Dot indicators inside carousel slide (8 slides) -->
+                                <div class="project-carousel-dots" id="fdCarouselDots">
+                                    <span class="carousel-dot active" data-index="0" role="button"
+                                        aria-label="Slide 1"></span>
+                                    <span class="carousel-dot" data-index="1" role="button" aria-label="Slide 2"></span>
+                                    <span class="carousel-dot" data-index="2" role="button" aria-label="Slide 3"></span>
+                                    <span class="carousel-dot" data-index="3" role="button" aria-label="Slide 4"></span>
+                                    <span class="carousel-dot" data-index="4" role="button" aria-label="Slide 5"></span>
+                                    <span class="carousel-dot" data-index="5" role="button" aria-label="Slide 6"></span>
+                                    <span class="carousel-dot" data-index="6" role="button" aria-label="Slide 7"></span>
+                                    <span class="carousel-dot" data-index="7" role="button" aria-label="Slide 8"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Info & Story Column -->
+                    <div class="project-modal-right">
+                        <div class="project-modal-header">
+                            <h2 class="project-modal-title" id="fdModalTitle">REBRANDING FACULTY<br>OF DESIGN UPH</h2>
+                            <p class="project-modal-category">VISUAL IDENTITY</p>
+                        </div>
+
+                        <div class="project-modal-story">
+                            <p>This project focuses on rebranding UPH's Faculty of Design, developing a cohesive visual
+                                identity that reflects its creative and multidisciplinary environment. The project
+                                includes a brand architecture for its three study programs, a custom typeface designed
+                                exclusively for FD UPH, and a comprehensive visual system.</p>
+                            <p>The new identity is applied across brand stationery, social media content layouts,
+                                promotional materials, and merchandise to ensure consistency across different
+                                touchpoints.</p>
+                        </div>
+
+                        <div class="project-modal-footer">
+                            <a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTA5MjE0OTc4MTk3NzQ2?story_media_id=3887224524173705473&amp;bqrl=d2N0ZDJseWN5dGVl"
+                                target="_blank" rel="noopener noreferrer" class="project-modal-btn">
+                                MORE ABOUT THIS ↗
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RECIPE BOOK PROJECT DETAIL POPUP MODAL -->
+            <div class="project-modal-backdrop" id="projectRecipeModal" aria-hidden="true">
+                <div class="project-modal-card" role="dialog" aria-modal="true" aria-labelledby="recipeModalTitle">
+                    <!-- Close button -->
+                    <button type="button" class="project-modal-close" id="closeRecipeModal"
+                        aria-label="Close project details">×</button>
+
+                    <!-- Left: Carousel Column -->
+                    <div class="project-modal-left">
+                        <div class="project-carousel" id="recipeCarousel">
+                            <div class="project-carousel-wrapper">
+                                <div class="project-carousel-viewport">
+                                    <div class="project-carousel-track" id="recipeCarouselTrack">
+                                        <div class="project-carousel-slide active">
+                                            <img src="assets/images/project/RECIPE BOOK/1.png"
+                                                alt="Calista's Recipe Book Photo 1" loading="eager">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/RECIPE BOOK/2.png"
+                                                alt="Calista's Recipe Book Photo 2" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/RECIPE BOOK/3.png"
+                                                alt="Calista's Recipe Book Photo 3" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/RECIPE BOOK/4.png"
+                                                alt="Calista's Recipe Book Photo 4" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/RECIPE BOOK/5.png"
+                                                alt="Calista's Recipe Book Photo 5" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/RECIPE BOOK/6.png"
+                                                alt="Calista's Recipe Book Photo 6" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/RECIPE BOOK/7.png"
+                                                alt="Calista's Recipe Book Photo 7" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/RECIPE BOOK/8.png"
+                                                alt="Calista's Recipe Book Photo 8" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/RECIPE BOOK/9.png"
+                                                alt="Calista's Recipe Book Photo 9" loading="lazy">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Carousel Navigation - Aligned to photo edges -->
+                                <button type="button" class="project-carousel-btn prev-btn" id="recipeCarouselPrev"
+                                    aria-label="Previous slide">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor"
+                                        stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="13.5 18 7.5 12 13.5 6"></polyline>
+                                    </svg>
+                                </button>
+                                <button type="button" class="project-carousel-btn next-btn" id="recipeCarouselNext"
+                                    aria-label="Next slide">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor"
+                                        stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="10.5 18 16.5 12 10.5 6"></polyline>
+                                    </svg>
+                                </button>
+
+                                <!-- Dot indicators inside carousel slide (9 slides) -->
+                                <div class="project-carousel-dots" id="recipeCarouselDots">
+                                    <span class="carousel-dot active" data-index="0" role="button"
+                                        aria-label="Slide 1"></span>
+                                    <span class="carousel-dot" data-index="1" role="button" aria-label="Slide 2"></span>
+                                    <span class="carousel-dot" data-index="2" role="button" aria-label="Slide 3"></span>
+                                    <span class="carousel-dot" data-index="3" role="button" aria-label="Slide 4"></span>
+                                    <span class="carousel-dot" data-index="4" role="button" aria-label="Slide 5"></span>
+                                    <span class="carousel-dot" data-index="5" role="button" aria-label="Slide 6"></span>
+                                    <span class="carousel-dot" data-index="6" role="button" aria-label="Slide 7"></span>
+                                    <span class="carousel-dot" data-index="7" role="button" aria-label="Slide 8"></span>
+                                    <span class="carousel-dot" data-index="8" role="button" aria-label="Slide 9"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Info & Story Column -->
+                    <div class="project-modal-right">
+                        <div class="project-modal-header">
+                            <h2 class="project-modal-title" id="recipeModalTitle">CALISTA'S<br>RECIPE BOOK</h2>
+                            <p class="project-modal-category">WATERCOLOR ILLUSTRATION BOOK</p>
+                        </div>
+
+                        <div class="project-modal-story">
+                            <p>Calista’s Recipe Book is a handmade cookbook celebrating the blend of Indonesian,
+                                Chinese, and Western cultures through a collection of treasured family recipes, passed
+                                down through generations. It features a variety of dishes, snacks, and beverages, each
+                                reflecting a different cultural influence and personal story.</p>
+                            <p>Featuring hand-painted watercolor illustrations, the book captures a warm and personal
+                                feel, celebrating food as more than just nourishment, but also as a reflection of
+                                family, cultural identity, and shared memories.</p>
+                        </div>
+
+                        <div class="project-modal-footer">
+                            <a href="https://www.instagram.com/reel/DOas3qND2TQ/?dmpr=MW1pb2RrZGpvbmI4dw=="
+                                target="_blank" rel="noopener noreferrer" class="project-modal-btn">
+                                MORE ABOUT THIS ↗
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MADE FOR MORE PROJECT DETAIL POPUP MODAL -->
+            <div class="project-modal-backdrop" id="projectM4mModal" aria-hidden="true">
+                <div class="project-modal-card" role="dialog" aria-modal="true" aria-labelledby="m4mModalTitle">
+                    <!-- Close button -->
+                    <button type="button" class="project-modal-close" id="closeM4mModal"
+                        aria-label="Close project details">×</button>
+
+                    <!-- Left: Carousel Column -->
+                    <div class="project-modal-left">
+                        <div class="project-carousel" id="m4mCarousel">
+                            <div class="project-carousel-wrapper">
+                                <div class="project-carousel-viewport">
+                                    <div class="project-carousel-track" id="m4mCarouselTrack">
+                                        <div class="project-carousel-slide active">
+                                            <img src="assets/images/project/made for more/1.png"
+                                                alt="Made For More Photo 1" loading="eager">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/made for more/2.png"
+                                                alt="Made For More Photo 2" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/made for more/3.png"
+                                                alt="Made For More Photo 3" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/made for more/4.png"
+                                                alt="Made For More Photo 4" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/made for more/5.png"
+                                                alt="Made For More Photo 5" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/made for more/6.png"
+                                                alt="Made For More Photo 6" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/made for more/7.png"
+                                                alt="Made For More Photo 7" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/made for more/8.png"
+                                                alt="Made For More Photo 8" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/made for more/9.png"
+                                                alt="Made For More Photo 9" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/made for more/10.png"
+                                                alt="Made For More Photo 10" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/made for more/11.png"
+                                                alt="Made For More Photo 11" loading="lazy">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/made for more/12.png"
+                                                alt="Made For More Photo 12" loading="lazy">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Carousel Navigation - Aligned to photo edges -->
+                                <button type="button" class="project-carousel-btn prev-btn" id="m4mCarouselPrev"
+                                    aria-label="Previous slide">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor"
+                                        stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="13.5 18 7.5 12 13.5 6"></polyline>
+                                    </svg>
+                                </button>
+                                <button type="button" class="project-carousel-btn next-btn" id="m4mCarouselNext"
+                                    aria-label="Next slide">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor"
+                                        stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="10.5 18 16.5 12 10.5 6"></polyline>
+                                    </svg>
+                                </button>
+
+                                <!-- Dot indicators inside carousel slide (12 slides) -->
+                                <div class="project-carousel-dots" id="m4mCarouselDots">
+                                    <span class="carousel-dot active" data-index="0" role="button"
+                                        aria-label="Slide 1"></span>
+                                    <span class="carousel-dot" data-index="1" role="button" aria-label="Slide 2"></span>
+                                    <span class="carousel-dot" data-index="2" role="button" aria-label="Slide 3"></span>
+                                    <span class="carousel-dot" data-index="3" role="button" aria-label="Slide 4"></span>
+                                    <span class="carousel-dot" data-index="4" role="button" aria-label="Slide 5"></span>
+                                    <span class="carousel-dot" data-index="5" role="button" aria-label="Slide 6"></span>
+                                    <span class="carousel-dot" data-index="6" role="button" aria-label="Slide 7"></span>
+                                    <span class="carousel-dot" data-index="7" role="button" aria-label="Slide 8"></span>
+                                    <span class="carousel-dot" data-index="8" role="button" aria-label="Slide 9"></span>
+                                    <span class="carousel-dot" data-index="9" role="button"
+                                        aria-label="Slide 10"></span>
+                                    <span class="carousel-dot" data-index="10" role="button"
+                                        aria-label="Slide 11"></span>
+                                    <span class="carousel-dot" data-index="11" role="button"
+                                        aria-label="Slide 12"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Info & Story Column -->
+                    <div class="project-modal-right">
+                        <div class="project-modal-header">
+                            <h2 class="project-modal-title" id="m4mModalTitle">MADE FOR MORE</h2>
+                            <p class="project-modal-category">BRAND IDENTITY &amp; PACKAGING DESIGN</p>
+                        </div>
+
+                        <div class="project-modal-story">
+                            <p>This project focuses on building a brand identity and packaging design for MADE
+                                FOR MORE, a plant-based instant creamer created as a versatile alternative
+                                to traditional dairy-based creamers. Inspired by the idea that better choices should
+                                never mean giving up the things you love, the brand aims to bring creamy goodness into a
+                                wider range of everyday favorites, from coffee and matcha to pastries, desserts, and
+                                beyond.</p>
+                            <p>Guided by the big idea “More of What You Love,” the visual identity
+                                embraces a playful and approachable personality through expressive typography, pastel
+                                color palettes, hand-drawn illustrations, and distinctive graphic elements. The
+                                packaging design highlights the product's versatility while creating a cohesive brand
+                                experience that encourages consumers to explore more possibilities and enjoy more of
+                                what they love.</p>
+                        </div>
+
+                        <div class="project-modal-footer">
+                            <a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTA5MjE0OTc4MTk3NzQ2?story_media_id=4014306165185777221&amp;bqrl=d2N0ZDJseWN5dGVl"
+                                target="_blank" rel="noopener noreferrer" class="project-modal-btn">
+                                MORE ABOUT THIS ↗
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HELLO BAKMIE PROJECT DETAIL POPUP MODAL -->
+            <div class="project-modal-backdrop" id="projectBakmieModal" aria-hidden="true">
+                <div class="project-modal-card" role="dialog" aria-modal="true" aria-labelledby="bakmieModalTitle">
+                    <!-- Close button -->
+                    <button type="button" class="project-modal-close" id="closeBakmieModal"
+                        aria-label="Close project details">×</button>
+
+                    <!-- Left: Carousel Column -->
+                    <div class="project-modal-left">
+                        <div class="project-carousel" id="bakmieCarousel">
+                            <div class="project-carousel-wrapper">
+                                <div class="project-carousel-viewport">
+                                    <div class="project-carousel-track" id="bakmieCarouselTrack">
+                                        <div class="project-carousel-slide active">
+                                            <img src="assets/images/project/hellobakmie/1.png"
+                                                alt="Hello Bakmie Photo 1" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/hellobakmie/2.png"
+                                                alt="Hello Bakmie Photo 2" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/hellobakmie/3.png"
+                                                alt="Hello Bakmie Photo 3" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/hellobakmie/4.png"
+                                                alt="Hello Bakmie Photo 4" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/hellobakmie/5.png"
+                                                alt="Hello Bakmie Photo 5" loading="eager" decoding="async">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Carousel Navigation - Aligned to photo edges -->
+                                <button type="button" class="project-carousel-btn prev-btn" id="bakmieCarouselPrev"
+                                    aria-label="Previous slide">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor"
+                                        stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="13.5 18 7.5 12 13.5 6"></polyline>
+                                    </svg>
+                                </button>
+                                <button type="button" class="project-carousel-btn next-btn" id="bakmieCarouselNext"
+                                    aria-label="Next slide">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor"
+                                        stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="10.5 18 16.5 12 10.5 6"></polyline>
+                                    </svg>
+                                </button>
+
+                                <!-- Dot indicators inside carousel slide (5 slides) -->
+                                <div class="project-carousel-dots" id="bakmieCarouselDots">
+                                    <span class="carousel-dot active" data-index="0" role="button"
+                                        aria-label="Slide 1"></span>
+                                    <span class="carousel-dot" data-index="1" role="button" aria-label="Slide 2"></span>
+                                    <span class="carousel-dot" data-index="2" role="button" aria-label="Slide 3"></span>
+                                    <span class="carousel-dot" data-index="3" role="button" aria-label="Slide 4"></span>
+                                    <span class="carousel-dot" data-index="4" role="button" aria-label="Slide 5"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Info & Story Column -->
+                    <div class="project-modal-right">
+                        <div class="project-modal-header">
+                            <h2 class="project-modal-title" id="bakmieModalTitle">HELLO BAKMIE</h2>
+                            <p class="project-modal-category">BRAND IDENTITY &amp; PACKAGING DESIGN</p>
+                        </div>
+
+                        <div class="project-modal-story">
+                            <p>Hello Bakmie is a noodle brand developed with a playful, sweet, and
+                                approachable personality. The brand is designed to create a warm and enjoyable dining
+                                experience, particularly for mothers who love gathering, chatting, and spending time
+                                together while waiting for their children after school. It positions itself as a casual
+                                and welcoming place to enjoy a bowl of noodles and share everyday moments.</p>
+                            <p>The visual identity embraces a predominantly pink color palette, complemented by warm
+                                brown and soft neutral tones to create a friendly and inviting atmosphere. Playful
+                                typography, cute illustrative elements, and a distinctive brand pattern work together to
+                                establish a cheerful and memorable identity. Through this visual approach, Hello Bakmie
+                                aims to make every visit feel comfortable, familiar, and full of joy.</p>
+                        </div>
+
+                        <div class="project-modal-footer">
+                            <a href="https://www.instagram.com/artbycals" target="_blank" rel="noopener noreferrer"
+                                class="project-modal-btn">
+                                MORE ABOUT THIS ↗
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CHILDHOOD & PLAY PROJECT DETAIL POPUP MODAL -->
+            <div class="project-modal-backdrop" id="projectBookModal" aria-hidden="true">
+                <div class="project-modal-card" role="dialog" aria-modal="true" aria-labelledby="bookModalTitle">
+                    <!-- Close button -->
+                    <button type="button" class="project-modal-close" id="closeBookModal"
+                        aria-label="Close project details">×</button>
+
+                    <!-- Left: Carousel Column -->
+                    <div class="project-modal-left">
+                        <div class="project-carousel" id="bookCarousel">
+                            <div class="project-carousel-wrapper">
+                                <div class="project-carousel-viewport">
+                                    <div class="project-carousel-track" id="bookCarouselTrack">
+                                        <div class="project-carousel-slide active">
+                                            <img src="assets/images/project/buku/1.png"
+                                                alt="Childhood &amp; Play Photo 1" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/buku/2.png"
+                                                alt="Childhood &amp; Play Photo 2" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/buku/3.png"
+                                                alt="Childhood &amp; Play Photo 3" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/buku/4.png"
+                                                alt="Childhood &amp; Play Photo 4" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/buku/5.png"
+                                                alt="Childhood &amp; Play Photo 5" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/buku/6.png"
+                                                alt="Childhood &amp; Play Photo 6" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/buku/7.png"
+                                                alt="Childhood &amp; Play Photo 7" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/buku/8.png"
+                                                alt="Childhood &amp; Play Photo 8" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/buku/9.png"
+                                                alt="Childhood &amp; Play Photo 9" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/buku/10.png"
+                                                alt="Childhood &amp; Play Photo 10" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/buku/11.png"
+                                                alt="Childhood &amp; Play Photo 11" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/buku/12.png"
+                                                alt="Childhood &amp; Play Photo 12" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/buku/13.png"
+                                                alt="Childhood &amp; Play Photo 13" loading="eager" decoding="async">
+                                        </div>
+                                        <div class="project-carousel-slide">
+                                            <img src="assets/images/project/buku/14.png"
+                                                alt="Childhood &amp; Play Photo 14" loading="eager" decoding="async">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Carousel Navigation - Aligned to photo edges -->
+                                <button type="button" class="project-carousel-btn prev-btn" id="bookCarouselPrev"
+                                    aria-label="Previous slide">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor"
+                                        stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="13.5 18 7.5 12 13.5 6"></polyline>
+                                    </svg>
+                                </button>
+                                <button type="button" class="project-carousel-btn next-btn" id="bookCarouselNext"
+                                    aria-label="Next slide">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor"
+                                        stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="10.5 18 16.5 12 10.5 6"></polyline>
+                                    </svg>
+                                </button>
+
+                                <!-- Dot indicators inside carousel slide (14 slides) -->
+                                <div class="project-carousel-dots" id="bookCarouselDots">
+                                    <span class="carousel-dot active" data-index="0" role="button"
+                                        aria-label="Slide 1"></span>
+                                    <span class="carousel-dot" data-index="1" role="button" aria-label="Slide 2"></span>
+                                    <span class="carousel-dot" data-index="2" role="button" aria-label="Slide 3"></span>
+                                    <span class="carousel-dot" data-index="3" role="button" aria-label="Slide 4"></span>
+                                    <span class="carousel-dot" data-index="4" role="button" aria-label="Slide 5"></span>
+                                    <span class="carousel-dot" data-index="5" role="button" aria-label="Slide 6"></span>
+                                    <span class="carousel-dot" data-index="6" role="button" aria-label="Slide 7"></span>
+                                    <span class="carousel-dot" data-index="7" role="button" aria-label="Slide 8"></span>
+                                    <span class="carousel-dot" data-index="8" role="button" aria-label="Slide 9"></span>
+                                    <span class="carousel-dot" data-index="9" role="button"
+                                        aria-label="Slide 10"></span>
+                                    <span class="carousel-dot" data-index="10" role="button"
+                                        aria-label="Slide 11"></span>
+                                    <span class="carousel-dot" data-index="11" role="button"
+                                        aria-label="Slide 12"></span>
+                                    <span class="carousel-dot" data-index="12" role="button"
+                                        aria-label="Slide 13"></span>
+                                    <span class="carousel-dot" data-index="13" role="button"
+                                        aria-label="Slide 14"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Info & Story Column -->
+                    <div class="project-modal-right">
+                        <div class="project-modal-header">
+                            <h2 class="project-modal-title" id="bookModalTitle">CHILDHOOD &amp; PLAY</h2>
+                            <p class="project-modal-category">BOOK DESIGN</p>
+                        </div>
+
+                        <div class="project-modal-story">
+                            <p>Childhood &amp; Play is an editorial book design that explores the
+                                evolution of childhood through fifty remarkable objects that have shaped the way
+                                children play, learn, and express their imagination across generations. Covering various
+                                categories, from traditional board games and toy animals to dolls, construction toys,
+                                and electronic games, the book highlights how play reflects cultural changes,
+                                creativity, and childhood experiences throughout history.</p>
+                            <p>The visual direction combines a nostalgic and playful atmosphere through warm pastel
+                                backgrounds, expressive typography, colorful toy photography, and decorative
+                                illustrations. The editorial layout balances informative content with engaging visuals,
+                                creating an enjoyable reading experience while preserving the educational value of the
+                                subject. The overall design aims to celebrate the timeless relationship between
+                                childhood, imagination, and play.</p>
+                        </div>
+
+                        <div class="project-modal-footer">
+                            <a href="https://www.instagram.com/artbycals" target="_blank" rel="noopener noreferrer"
+                                class="project-modal-btn">
+                                MORE ABOUT THIS ↗
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <div class="gallery-stage">
+                <!-- 1. Title: Art Gallery script -->
+                <div class="gallery-item item-gallery-title">
+                    <img src="assets/images/gallery/gallery-title.png" alt="Art Gallery">
+                </div>
+
+                <!-- 2. Pink heart button -->
+                <div class="gallery-item item-button-hati">
+                    <img src="assets/images/gallery/button-hati.png" alt="Heart Button">
+                </div>
+
+                <!-- 3. Digi camera carousel (9 frames, 1s interval, no transition) -->
+                <div class="gallery-item gallery-carousel item-digi-carousel" id="galleryDigiCarousel">
+                    <img src="assets/images/gallery/digi-1.png" class="gallery-carousel-slide active"
+                        alt="Digital Camera Photo 1">
+                    <img src="assets/images/gallery/digi-2.png" class="gallery-carousel-slide"
+                        alt="Digital Camera Photo 2">
+                    <img src="assets/images/gallery/digi-3.png" class="gallery-carousel-slide"
+                        alt="Digital Camera Photo 3">
+                    <img src="assets/images/gallery/digi-4.png" class="gallery-carousel-slide"
+                        alt="Digital Camera Photo 4">
+                    <img src="assets/images/gallery/digi-5.png" class="gallery-carousel-slide"
+                        alt="Digital Camera Photo 5">
+                    <img src="assets/images/gallery/digi-6.png" class="gallery-carousel-slide"
+                        alt="Digital Camera Photo 6">
+                    <img src="assets/images/gallery/digi-7.png" class="gallery-carousel-slide"
+                        alt="Digital Camera Photo 7">
+                    <img src="assets/images/gallery/digi-8.png" class="gallery-carousel-slide"
+                        alt="Digital Camera Photo 8">
+                    <img src="assets/images/gallery/digi-9.png" class="gallery-carousel-slide"
+                        alt="Digital Camera Photo 9">
+                </div>
+
+                <!-- 4. Portrait of girl with pink background -->
+                <div class="gallery-item item-portrait-girl">
+                    <img src="assets/images/gallery/portrait-painting.png" alt="Portrait Painting">
+                </div>
+
+                <!-- 5. Labuan Bajo frame with video behind -->
+                <div class="gallery-item item-labuan-bajo gallery-video-card" title="Click to play / pause video">
+                    <video class="gallery-frame-video labuan-video" src="assets/images/gallery/labuan-bajo-vid.mov"
+                        autoplay loop muted playsinline preload="auto"></video>
+                    <img class="gallery-frame-overlay" src="assets/images/gallery/labuanbajo.png"
+                        alt="Labuan Bajo Frame">
+                    <div class="gallery-video-play-badge" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- 6. Denim flower -->
+                <div class="gallery-item item-denim-flower">
+                    <img src="assets/images/gallery/denimflower.png" alt="Denim Flower">
+                </div>
+
+                <!-- 7. Floral pastel horizontal painting -->
+                <div class="gallery-item item-floral-pastel-top">
+                    <img src="assets/images/gallery/painting-1.png" alt="Floral Pastel Painting">
+                </div>
+
+                <!-- 8. Girl in pink gown -->
+                <div class="gallery-item item-girl-dress">
+                    <img src="assets/images/gallery/Art Gallery-6.png" alt="Fashion Illustration">
+                </div>
+
+                <!-- 9. Silver stars -->
+                <div class="gallery-item item-silver-stars">
+                    <img src="assets/images/gallery/silverstar.png" alt="Silver Stars">
+                </div>
+
+                <!-- 10. Pearl ribbon -->
+                <div class="gallery-item item-pearl-ribbon">
+                    <img src="assets/images/gallery/pearlribbon.png" alt="Pearl Ribbon">
+                </div>
+
+                <!-- 11. Watercolor painting frame with video behind -->
+                <div class="gallery-item item-francesca-video gallery-video-card" title="Click to play / pause video">
+                    <video class="gallery-frame-video francesca-video" src="assets/images/gallery/francesca-vid.mov"
+                        autoplay loop muted playsinline preload="auto"></video>
+                    <img class="gallery-frame-overlay" src="assets/images/gallery/watercolor.png"
+                        alt="Watercolor Painting Frame">
+                    <div class="gallery-video-play-badge" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- 12. Pink tulip flower -->
+                <div class="gallery-item item-tulip-flower">
+                    <img src="assets/images/gallery/tulip.png" alt="Pink Tulip">
+                </div>
+
+                <!-- 13. Matcha iced drink -->
+                <div class="gallery-item item-matcha-cup">
+                    <img src="assets/images/gallery/matcha.png" alt="Matcha Drink">
+                </div>
+
+                <!-- 14. Japan Trip junk journal notebook -->
+                <div class="gallery-item item-japan-junk-book">
+                    <img src="assets/images/gallery/junkjurnal.png" alt="2025 Japan Trip Junk Journal">
+                </div>
+
+                <!-- 15. Pocky polaroid carousel (5 frames, 1s interval, no transition) -->
+                <div class="gallery-item gallery-carousel item-pocky-carousel" id="galleryJapanCarousel">
+                    <img src="assets/images/gallery/japan-1.png" class="gallery-carousel-slide active"
+                        alt="Japan Journal 1">
+                    <img src="assets/images/gallery/japan-2.png" class="gallery-carousel-slide" alt="Japan Journal 2">
+                    <img src="assets/images/gallery/japan-3.png" class="gallery-carousel-slide" alt="Japan Journal 3">
+                    <img src="assets/images/gallery/japan-4.png" class="gallery-carousel-slide" alt="Japan Journal 4">
+                    <img src="assets/images/gallery/japan-5.png" class="gallery-carousel-slide" alt="Japan Journal 5">
+                </div>
+
+                <!-- 16. Charcoal Still Life Drawing -->
+                <div class="gallery-item item-charcoal-drawing">
+                    <img src="assets/images/gallery/painting-7.png" alt="Charcoal Still Life Drawing">
+                </div>
+
+                <!-- 17. Digital Illustration underwater -->
+                <div class="gallery-item item-underwater-digi">
+                    <img src="assets/images/gallery/painting-4.png" alt="Digital Illustration">
+                </div>
+
+                <!-- 18. Acrylic Painting palace -->
+                <div class="gallery-item item-palace-acrylic">
+                    <img src="assets/images/gallery/painting-3.png" alt="Acrylic Painting">
+                </div>
+
+                <!-- 19. Giraffe doll -->
+                <div class="gallery-item item-giraffe-doll">
+                    <img src="assets/images/gallery/giraffedoll.png" alt="Giraffe Doll">
+                </div>
+
+                <!-- 20. Floral card left -->
+                <div class="gallery-item item-floral-card-left">
+                    <img src="assets/images/gallery/painting-floral.png" alt="Floral Artwork">
+                </div>
+
+                <!-- 21. Pencil Drawing monstera carousel (3 frames, 1s interval, no transition) -->
+                <div class="gallery-item gallery-carousel item-pencil-carousel" id="galleryPencilCarousel">
+                    <img src="assets/images/gallery/pencil-1.png" class="gallery-carousel-slide active"
+                        alt="Pencil Drawing 1">
+                    <img src="assets/images/gallery/pencil-2.png" class="gallery-carousel-slide" alt="Pencil Drawing 2">
+                    <img src="assets/images/gallery/pencil-3.png" class="gallery-carousel-slide" alt="Pencil Drawing 3">
+                </div>
+
+                <!-- 22. Textured beach painting -->
+                <div class="gallery-item item-textured-beach">
+                    <img src="assets/images/gallery/painting-6.png" alt="Textured Painting">
+                </div>
+
+                <!-- 23. Seashell -->
+                <div class="gallery-item item-seashell">
+                    <img src="assets/images/gallery/seashell.png" alt="Seashell">
+                </div>
+
+                <!-- 24. Bandung Study Tour journal carousel (5 frames, 1s interval, no transition) -->
+                <div class="gallery-item gallery-carousel item-bandung-carousel" id="galleryJurnalCarousel">
+                    <img src="assets/images/gallery/jurnal-1.png" class="gallery-carousel-slide active"
+                        alt="Bandung Journal 1">
+                    <img src="assets/images/gallery/jurnal-2.png" class="gallery-carousel-slide"
+                        alt="Bandung Journal 2">
+                    <img src="assets/images/gallery/jurnal-3.png" class="gallery-carousel-slide"
+                        alt="Bandung Journal 3">
+                    <img src="assets/images/gallery/jurnal-4.png" class="gallery-carousel-slide"
+                        alt="Bandung Journal 4">
+                    <img src="assets/images/gallery/jurnal-5.png" class="gallery-carousel-slide"
+                        alt="Bandung Journal 5">
+                </div>
+
+                <!-- 25. Denim star -->
+                <div class="gallery-item item-denim-star">
+                    <img src="assets/images/gallery/denimstar.png" alt="Denim Star">
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="contact-sticky-viewport">
+                <!-- Envelope Group: Moves down by 10% of height from Frame A to Frame B -->
+                <div class="envelope-group" id="envelopeGroup">
+                    <!-- Layer 1: Back Envelope (z 1) -->
+                    <img src="assets/images/contact/back-envelope.png" class="back-envelope" alt="Envelope Back">
+
+                    <!-- Layer 2: Business Card (z 2) -->
+                    <div class="envelope-item item-card" data-start="0.10" data-end="0.70">
+                        <img src="assets/images/contact/bussiness-card.png" class="card-bg" alt="Business Card">
+                        <!-- Outbound Link: @calistasolihin -->
+                        <a href="https://www.instagram.com/calistasolihin?utm_source=ig_web_button_share_sheet&amp;bqrl=ZDNlZDc0MzIxNw=="
+                            target="_blank" rel="noopener noreferrer" class="card-link link-calistasolihin"
+                            aria-label="Instagram @calistasolihin" title="Instagram: @calistasolihin"></a>
+                        <!-- Outbound Link: @artbycals -->
+                        <a href="https://www.instagram.com/artbycals?utm_source=ig_web_button_share_sheet&amp;lqvp=ZDNlZDc0MzIxNw=="
+                            target="_blank" rel="noopener noreferrer" class="card-link link-artbycals"
+                            aria-label="Instagram @artbycals" title="Instagram: @artbycals"></a>
+                        <!-- Outbound Link: Email to calistasolihinn@gmail.com -->
+                        <a href="mailto:calistasolihinn@gmail.com" class="card-link link-email"
+                            aria-label="Send email to calistasolihinn@gmail.com"
+                            title="Email: calistasolihinn@gmail.com"></a>
+                        <!-- Outbound Link: LinkedIn -->
+                        <a href="https://www.linkedin.com/in/calista-solihin" target="_blank" rel="noopener noreferrer"
+                            class="card-link link-linkedin" aria-label="LinkedIn profile"
+                            title="LinkedIn: calista-solihin"></a>
+                    </div>
+
+                    <!-- Layer 3: Profile Photo Polaroid (z 3) -->
+                    <img src="assets/images/contact/profile-photo.png" class="envelope-item item-photo"
+                        data-start="0.20" data-end="0.90" alt="Profile Photo">
+
+                    <!-- Layer 4: Warm Message Doily (z 4) -->
+                    <img src="assets/images/contact/warm-message.png" class="envelope-item item-message"
+                        data-start="0.00" data-end="0.60" alt="Warm Message">
+
+                    <!-- Layer 5: Front Envelope (z 5, semi-transparent 85-90% opacity overlay) -->
+                    <img src="assets/images/contact/front-envelope.png?v=2" class="front-envelope" alt="Envelope Front">
+
+                    <!-- Layer 6: White Flower (z 6, always on top) -->
+                    <img src="assets/images/contact/white-flower.png" class="envelope-item item-flower"
+                        data-start="0.30" data-end="1.00" alt="White Flower">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Floating Sound Button (Fixed across all sections) -->
+    <button class="sound-button is-enabled" aria-label="Toggle sound effects" aria-pressed="true"
+        title="Sound effects: ON (Click to mute)">
+        <img src="assets/images/sound-icon.png" alt="Sound toggle icon">
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="assets/jss/cursor.js"></script>
+    <script src="assets/jss/navbar.js?v=20261130a"></script>
+    <script src="assets/jss/home.js?v=20261128a"></script>
+    <script src="assets/jss/about.js?v=20261130f"></script>
+    <script src="assets/jss/experience.js"></script>
+    <script src="assets/jss/project.js?v=20261128i"></script>
+    <script src="assets/jss/gallery.js?v=20261130a"></script>
+    <script src="assets/jss/contact.js?v=20261130h"></script>
+    <script src="assets/jss/scrapbook-assets-data.js?v=20261126c"></script>
+    <script src="assets/jss/scrapbook.js?v=20261130a"></script>
+    <script src="assets/jss/mobile-responsive.js?v=20261130c"></script>
+</body>
+
+</html>
